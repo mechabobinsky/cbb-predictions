@@ -24,7 +24,7 @@ I committed these before the first prediction file, and they apply to everything
 | Folder | File | When |
 | --- | --- | --- |
 | `preds/` | `preds_<date>.csv`, the frozen predictions, one row per game | Every morning before first tip |
-| `preds/` | `close_<date>.csv`, market prices near tip time | During the day |
+| `preds/` | `close_<date>.csv`, the Polymarket spread and total near tip time | Morning after |
 | `slate/` | `slate_<date>.json`, matchup and four factors data for the site | Every morning |
 | `totals/` | `totals_<date>.csv`, simulated distribution of each game's total | Every morning |
 | `ratings/` | `ratings_<date>.csv`, team ratings as of that morning | Every morning |
@@ -46,6 +46,9 @@ Dates in file names are Central time slate dates, `YYYY-MM-DD`. Times inside fil
 | `p_home_win` | Model's chance the home team wins |
 | `mkt_spread`, `mkt_total`, `mkt_p_home` | Polymarket spread, total and home win chance when the model ran |
 | `mkt_time_utc` | When those market prices were captured |
+| `ask_home_spread`, `ask_away_spread` | Polymarket price to buy each side of the spread, at `mkt_spread` |
+| `ask_over`, `ask_under` | Polymarket price to buy the over and the under, at `mkt_total` |
+| `fee_coef` | Polymarket taker fee coefficient (fee = coef x price x (1 - price)) |
 | `p_over` | Model's chance the game goes over `mkt_total` |
 | `model_version` | Which version of the model made the row |
 | `run_utc` | When the model run finished |
