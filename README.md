@@ -11,7 +11,7 @@ The model itself (ratings plus a game simulator, written in R) stays private. Ev
 
 I committed these before the first prediction file, and they apply to everything in this repo.
 
-1. Each day's predictions are committed before the earliest tip on that date. I aim for 10:30 a.m. Central. If a game tipped before the commit, it isn't graded, and I list it in `notes/excluded_games.md`.
+1. Each day's predictions are committed before the earliest tip on that date. I aim for 10:00 a.m. Central. If a game tipped before the commit, it isn't graded, and I list it in `notes/excluded_games.md`.
 2. Prediction files never get edited or deleted. If I find a mistake, I explain it in `notes/`. Git history shows every change anyway.
 3. Every game in a file gets graded, not just the ones I like.
 4. Every row has a model version. When I change the model, it goes in `notes/changelog.md` with the date. Old versions stay in the record.
