@@ -1,23 +1,23 @@
 # mechabobinsky: college basketball predictions
 
-This repo holds my daily predictions for NCAA Division I men's basketball. I commit each day's file before the first game tips, so the timestamp shows the prediction came first. Then I grade every game in public.
+This repo holds daily predictions for NCAA Division I men's basketball. If a game includes a non-D1 opponent, it will not be included. Everyday, the prediction file is committed before the first tipoff, so the timestamp shows the prediction came first. Grading is public.
 
 Site: https://mechabobinsky.com
 Email: basketball@mechabobinsky.com
 
-The model itself (ratings plus a game simulator, written in R) stays private. Everything it predicts ends up here.
+The model itself will be private; only predictions will be public.
 
 ## The rules
 
 I committed these before the first prediction file, and they apply to everything in this repo.
 
-1. Each day's predictions are committed before the earliest tip on that date. I aim for 10:00 a.m. Central. If a game tipped before the commit, it isn't graded, and I list it in `notes/excluded_games.md`.
+1. Each day's predictions are committed before the earliest tip on that date. I aim for 10:00 a.m. CST. If a game tipped before the commit, it isn't graded, and I list it in `notes/excluded_games.md`.
 2. Prediction files never get edited or deleted. If I find a mistake, I explain it in `notes/`. Git history shows every change anyway.
-3. Every game in a file gets graded, not just the ones I like.
-4. Every row has a model version. When I change the model, it goes in `notes/changelog.md` with the date. Old versions stay in the record.
-5. Results are shown next to the market. A model that beats nobody isn't worth much.
-6. If I miss a day or post late, it goes in `notes/missed_days.md`. I don't backfill.
-7. These are projections, not bets. If I ever post actual plays, they'll follow a written rule and get tracked on their own.
+3. Every game in a file gets graded, not just the ones I like (unfortunately).
+4. Every row has a model version. When I change the model, it goes in `notes/changelog.md` with the date. Old versions will remain in the record.
+5. Results are shown next to the market, which I am using as the benchmark to beat.
+6. If I miss a day or post late, it goes in `notes/missed_days.md`.
+7. These are projections, not bets. Don't get it twisted.
 
 ## What's in each folder
 
@@ -60,10 +60,10 @@ Dates in file names are Central time slate dates, `YYYY-MM-DD`. Times inside fil
 - No Polymarket line: graded on winner, margin and total error only.
 - Postponed or cancelled: not graded, listed in `notes/excluded_games.md`.
 
-## Checking my work
+## Checking predictions
 
 `results/graded_games.csv` can be rebuilt from the files in `preds/` and final scores. I'll post the grading script here so anyone can rerun it.
 
 ## Disclaimer
 
-This is for information and fun. It isn't betting or financial advice, and past results don't guarantee anything. If you bet, do it only where it's legal, only if you're old enough, and only with money you can afford to lose. If gambling is a problem for you or someone you know, call or text 1-800-GAMBLER.
+Reading this disclaimer is acknowledgement of all following information. This is for informational purposes only. This is not betting or financial advice and should not be construed as such. Past results are not a guarantee of future performance. If you bet, do it only where it's legal, only if you're old enough, and only with money you can afford to lose. If gambling is a problem for you or someone you know, call or text 1-800-GAMBLER.
