@@ -2,6 +2,17 @@
 
 Every change to the model that affects predictions goes here, with the date it took effect. The `model_version` column in each prediction file matches a version below.
 
-## v2.0 (2026-12-19)
+## v2.4 (2026-12-17)
 
-First public version. Team ratings plus a game simulator. Market numbers come from Polymarket.
+First public version. The public record starts with it on 2026-12-19.
+
+Team ratings and game projections come from the rating engine (opponent-adjusted offense, defense and tempo). Tempo now gives recent games a little more weight than older ones. The market is a blend of DraftKings, Polymarket and Kalshi.
+
+## Before the public record
+
+These versions appear only in the pre-public history (`history/`), which is not part of the record.
+
+- v2.3 (2026-12-03): adjustment for missing players.
+- v2.2 (2026-12-02): changes to the preseason starting point, and to home court in non-conference games.
+- v2.1 (2026-12-01): limit on how much one blowout can move a team's rating.
+- v2.0 (2026-11-29): the engine's first daily predictions.
