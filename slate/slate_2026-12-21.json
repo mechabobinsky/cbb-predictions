@@ -1,0 +1,3203 @@
+{
+  "date": "2026-12-21",
+  "model_version": "v2.4",
+  "run_utc": "2026-12-21T16:00:17Z",
+  "games": [
+    {
+      "game_id": "2026-12-21_miami-fl_usc-upstate",
+      "tip_utc": "2026-12-21T18:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 92.8,
+        "away": 54.2,
+        "margin": 38.6,
+        "total": 147,
+        "p_home_win": 1,
+        "total_sd": 16.4,
+        "p_over": 0.393
+      },
+      "market": {
+        "spread": -40.5,
+        "total": 151.5,
+        "p_home": 0.992,
+        "sources": 3,
+        "used": "spread: dk pm ks | total: dk pm ks | win: pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Miami FL",
+        "conf": "ACC",
+        "rank": 8,
+        "adj_o": 121.1,
+        "adj_d": 89.5,
+        "net": 31.6,
+        "tempo": 70.2,
+        "tempo_momentum": -1,
+        "offense": {
+          "efg": 55.2,
+          "to": 16.3,
+          "orb": 34.5,
+          "ftr": 35.3,
+          "ft_pct": 71
+        },
+        "opp_defense": {
+          "efg": 51.5,
+          "to": 16.2,
+          "orb": 32.7,
+          "ftr": 36.4
+        }
+      },
+      "away": {
+        "team": "USC Upstate",
+        "conf": "BSth",
+        "rank": 343,
+        "adj_o": 94.7,
+        "adj_d": 113.4,
+        "net": -18.7,
+        "tempo": 68.8,
+        "tempo_momentum": 1.1,
+        "offense": {
+          "efg": 48.3,
+          "to": 20.7,
+          "orb": 30.3,
+          "ftr": 32.5,
+          "ft_pct": 68.4
+        },
+        "opp_defense": {
+          "efg": 45.7,
+          "to": 18.9,
+          "orb": 27.8,
+          "ftr": 31.5
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_grambling-st_appalachian-st",
+      "tip_utc": "2026-12-21T19:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 65,
+        "away": 69.7,
+        "margin": -4.8,
+        "total": 134.7,
+        "p_home_win": 0.334,
+        "total_sd": 16.4,
+        "p_over": 0.433
+      },
+      "market": {
+        "spread": 4.5,
+        "total": 137.5,
+        "p_home": 0.364,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Grambling St.",
+        "conf": "SWAC",
+        "rank": 276,
+        "adj_o": 99.2,
+        "adj_d": 109.8,
+        "net": -10.6,
+        "tempo": 69.3,
+        "tempo_momentum": -0.6,
+        "offense": {
+          "efg": 48.7,
+          "to": 18.4,
+          "orb": 30.7,
+          "ftr": 35.7,
+          "ft_pct": 70.4
+        },
+        "opp_defense": {
+          "efg": 47.2,
+          "to": 15.8,
+          "orb": 32.8,
+          "ftr": 33.5
+        }
+      },
+      "away": {
+        "team": "Appalachian St.",
+        "conf": "SB",
+        "rank": 135,
+        "adj_o": 106.2,
+        "adj_d": 104.9,
+        "net": 1.3,
+        "tempo": 64.6,
+        "tempo_momentum": 0.2,
+        "offense": {
+          "efg": 51.2,
+          "to": 16.6,
+          "orb": 29.8,
+          "ftr": 31.8,
+          "ft_pct": 68
+        },
+        "opp_defense": {
+          "efg": 51.3,
+          "to": 16.5,
+          "orb": 32.1,
+          "ftr": 40.7
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_maine_merrimack",
+      "tip_utc": "2026-12-21T19:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 60.4,
+        "away": 65.4,
+        "margin": -5,
+        "total": 125.8,
+        "p_home_win": 0.327,
+        "total_sd": 16.4,
+        "p_over": 0.435
+      },
+      "market": {
+        "spread": 6.5,
+        "total": 128.5,
+        "p_home": 0.293,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Maine",
+        "conf": "AE",
+        "rank": 353,
+        "adj_o": 92.2,
+        "adj_d": 112.8,
+        "net": -20.6,
+        "tempo": 67.5,
+        "tempo_momentum": -1.2,
+        "offense": {
+          "efg": 49.9,
+          "to": 19.8,
+          "orb": 24.2,
+          "ftr": 37.3,
+          "ft_pct": 69.6
+        },
+        "opp_defense": {
+          "efg": 51.2,
+          "to": 21,
+          "orb": 38.5,
+          "ftr": 37.7
+        }
+      },
+      "away": {
+        "team": "Merrimack",
+        "conf": "Metro",
+        "rank": 232,
+        "adj_o": 101.8,
+        "adj_d": 109,
+        "net": -7.2,
+        "tempo": 63.7,
+        "tempo_momentum": -0,
+        "offense": {
+          "efg": 50.7,
+          "to": 17.8,
+          "orb": 28.5,
+          "ftr": 29.8,
+          "ft_pct": 70.1
+        },
+        "opp_defense": {
+          "efg": 49.4,
+          "to": 17.3,
+          "orb": 34.6,
+          "ftr": 37.5
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_notre-dame_le-moyne",
+      "tip_utc": "2026-12-21T19:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 88.2,
+        "away": 59.8,
+        "margin": 28.4,
+        "total": 148.1,
+        "p_home_win": 0.995,
+        "total_sd": 16.4,
+        "p_over": 0.49
+      },
+      "market": {
+        "spread": -27.5,
+        "total": 148.5,
+        "p_home": 0.982,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Notre Dame",
+        "conf": "ACC",
+        "rank": 62,
+        "adj_o": 119.2,
+        "adj_d": 101.6,
+        "net": 17.6,
+        "tempo": 67.2,
+        "tempo_momentum": -1.9,
+        "offense": {
+          "efg": 56.2,
+          "to": 16.7,
+          "orb": 31.8,
+          "ftr": 37.9,
+          "ft_pct": 74.2
+        },
+        "opp_defense": {
+          "efg": 50.2,
+          "to": 16.6,
+          "orb": 34.9,
+          "ftr": 33.5
+        }
+      },
+      "away": {
+        "team": "Le Moyne",
+        "conf": "NEC",
+        "rank": 342,
+        "adj_o": 97,
+        "adj_d": 115.6,
+        "net": -18.5,
+        "tempo": 68.1,
+        "tempo_momentum": -0.2,
+        "offense": {
+          "efg": 48.9,
+          "to": 20.5,
+          "orb": 29.8,
+          "ftr": 32.9,
+          "ft_pct": 74.7
+        },
+        "opp_defense": {
+          "efg": 50.1,
+          "to": 18.5,
+          "orb": 29.2,
+          "ftr": 35
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_texas-a-m_north-florida",
+      "tip_utc": "2026-12-21T19:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 104.9,
+        "away": 73.2,
+        "margin": 31.7,
+        "total": 178,
+        "p_home_win": 0.998,
+        "total_sd": 16.4,
+        "p_over": 0.417
+      },
+      "market": {
+        "spread": -32.5,
+        "total": 181.5,
+        "p_home": 0.984,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Texas A&M",
+        "conf": "SEC",
+        "rank": 34,
+        "adj_o": 120.4,
+        "adj_d": 97,
+        "net": 23.4,
+        "tempo": 74.9,
+        "tempo_momentum": 1.5,
+        "offense": {
+          "efg": 54.9,
+          "to": 16.4,
+          "orb": 32.8,
+          "ftr": 40.7,
+          "ft_pct": 70.8
+        },
+        "opp_defense": {
+          "efg": 49.8,
+          "to": 17.1,
+          "orb": 34.3,
+          "ftr": 35.4
+        }
+      },
+      "away": {
+        "team": "North Florida",
+        "conf": "ASun",
+        "rank": 270,
+        "adj_o": 102.6,
+        "adj_d": 112.9,
+        "net": -10.4,
+        "tempo": 74.2,
+        "tempo_momentum": -0.1,
+        "offense": {
+          "efg": 49.8,
+          "to": 17.5,
+          "orb": 29.7,
+          "ftr": 35.8,
+          "ft_pct": 71.4
+        },
+        "opp_defense": {
+          "efg": 48.1,
+          "to": 22.4,
+          "orb": 32.2,
+          "ftr": 37.2
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_air-force_eastern-kentucky",
+      "tip_utc": "2026-12-21T20:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 83,
+        "away": 78,
+        "margin": 4.9,
+        "total": 161,
+        "p_home_win": 0.671,
+        "total_sd": 16.4,
+        "p_over": 0.324
+      },
+      "market": {
+        "spread": -6.5,
+        "total": 168.5,
+        "p_home": 0.696,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Air Force",
+        "conf": "MWC",
+        "rank": 275,
+        "adj_o": 105.3,
+        "adj_d": 115.9,
+        "net": -10.5,
+        "tempo": 74.1,
+        "tempo_momentum": 2,
+        "offense": {
+          "efg": 49.4,
+          "to": 17.4,
+          "orb": 33.5,
+          "ftr": 43.9,
+          "ft_pct": 73.2
+        },
+        "opp_defense": {
+          "efg": 50.8,
+          "to": 17.7,
+          "orb": 35.2,
+          "ftr": 38.1
+        }
+      },
+      "away": {
+        "team": "Eastern Kentucky",
+        "conf": "UAC",
+        "rank": 279,
+        "adj_o": 101.5,
+        "adj_d": 112.4,
+        "net": -10.9,
+        "tempo": 67.4,
+        "tempo_momentum": 0.4,
+        "offense": {
+          "efg": 49.2,
+          "to": 17.4,
+          "orb": 30.4,
+          "ftr": 27.7,
+          "ft_pct": 71.6
+        },
+        "opp_defense": {
+          "efg": 54.1,
+          "to": 18.9,
+          "orb": 33.7,
+          "ftr": 34.9
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_missouri-st_illinois-chicago",
+      "tip_utc": "2026-12-21T20:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 62.9,
+        "away": 68.1,
+        "margin": -5.2,
+        "total": 131,
+        "p_home_win": 0.32,
+        "total_sd": 16.4,
+        "p_over": 0.392
+      },
+      "market": {
+        "spread": 8.5,
+        "total": 135.5,
+        "p_home": 0.216,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Missouri St.",
+        "conf": "CUSA",
+        "rank": 271,
+        "adj_o": 99.3,
+        "adj_d": 109.7,
+        "net": -10.4,
+        "tempo": 66.5,
+        "tempo_momentum": null,
+        "offense": {
+          "efg": 49.2,
+          "to": 19.9,
+          "orb": 33.4,
+          "ftr": 34.8,
+          "ft_pct": 63
+        },
+        "opp_defense": {
+          "efg": 51.1,
+          "to": 21.5,
+          "orb": 37.1,
+          "ftr": 31.3
+        }
+      },
+      "away": {
+        "team": "Illinois Chicago",
+        "conf": "MVC",
+        "rank": 127,
+        "adj_o": 106.8,
+        "adj_d": 104.3,
+        "net": 2.5,
+        "tempo": 65.6,
+        "tempo_momentum": 0.4,
+        "offense": {
+          "efg": 51.7,
+          "to": 18.5,
+          "orb": 32.4,
+          "ftr": 35.8,
+          "ft_pct": 70.2
+        },
+        "opp_defense": {
+          "efg": 49.5,
+          "to": 16.7,
+          "orb": 32.4,
+          "ftr": 37.8
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_uab_unc-asheville",
+      "tip_utc": "2026-12-21T20:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 79.5,
+        "away": 68.8,
+        "margin": 10.7,
+        "total": 148.3,
+        "p_home_win": 0.833,
+        "total_sd": 16.4,
+        "p_over": 0.472
+      },
+      "market": {
+        "spread": -11,
+        "total": 149.5,
+        "p_home": 0.854,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "UAB",
+        "conf": "Amer",
+        "rank": 192,
+        "adj_o": 108.9,
+        "adj_d": 112.7,
+        "net": -3.8,
+        "tempo": 68.2,
+        "tempo_momentum": -0.6,
+        "offense": {
+          "efg": 50,
+          "to": 15.8,
+          "orb": 31.2,
+          "ftr": 37.4,
+          "ft_pct": 74.3
+        },
+        "opp_defense": {
+          "efg": 52.5,
+          "to": 17.2,
+          "orb": 34.9,
+          "ftr": 44.5
+        }
+      },
+      "away": {
+        "team": "UNC Asheville",
+        "conf": "BSth",
+        "rank": 304,
+        "adj_o": 99.8,
+        "adj_d": 113.9,
+        "net": -14.1,
+        "tempo": 67.3,
+        "tempo_momentum": -1.2,
+        "offense": {
+          "efg": 51.8,
+          "to": 20.8,
+          "orb": 30.2,
+          "ftr": 34.6,
+          "ft_pct": 67.7
+        },
+        "opp_defense": {
+          "efg": 52.9,
+          "to": 17,
+          "orb": 33.7,
+          "ftr": 33.4
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_umkc_siu-edwardsville",
+      "tip_utc": "2026-12-21T20:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 71,
+        "away": 67.1,
+        "margin": 3.9,
+        "total": 138.1,
+        "p_home_win": 0.637,
+        "total_sd": 16.4,
+        "p_over": 0.453
+      },
+      "market": {
+        "spread": -3.5,
+        "total": 140,
+        "p_home": 0.616,
+        "sources": 2,
+        "used": "dk pm",
+        "note": ""
+      },
+      "home": {
+        "team": "UMKC",
+        "conf": "Sum",
+        "rank": 257,
+        "adj_o": 104.8,
+        "adj_d": 114.1,
+        "net": -9.3,
+        "tempo": 67.6,
+        "tempo_momentum": 0.5,
+        "offense": {
+          "efg": 52.6,
+          "to": 18,
+          "orb": 28.1,
+          "ftr": 38.5,
+          "ft_pct": 74.8
+        },
+        "opp_defense": {
+          "efg": 50.6,
+          "to": 18.4,
+          "orb": 33.1,
+          "ftr": 38.3
+        }
+      },
+      "away": {
+        "team": "SIU Edwardsville",
+        "conf": "OVC",
+        "rank": 250,
+        "adj_o": 98.4,
+        "adj_d": 107.4,
+        "net": -9,
+        "tempo": 66.6,
+        "tempo_momentum": 0,
+        "offense": {
+          "efg": 47.9,
+          "to": 19.3,
+          "orb": 30.9,
+          "ftr": 34.2,
+          "ft_pct": 70.5
+        },
+        "opp_defense": {
+          "efg": 51.9,
+          "to": 16.3,
+          "orb": 30.9,
+          "ftr": 37.9
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_michigan_detroit-mercy",
+      "tip_utc": "2026-12-21T21:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 102.9,
+        "away": 65,
+        "margin": 37.9,
+        "total": 167.8,
+        "p_home_win": 1,
+        "total_sd": 16.4,
+        "p_over": 0.604
+      },
+      "market": {
+        "spread": -36,
+        "total": 163.5,
+        "p_home": 0.988,
+        "sources": 3,
+        "used": "spread: dk pm ks | total: dk pm ks | win: pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Michigan",
+        "conf": "B10",
+        "rank": 28,
+        "adj_o": 123.5,
+        "adj_d": 98.1,
+        "net": 25.4,
+        "tempo": 73.3,
+        "tempo_momentum": 0.2,
+        "offense": {
+          "efg": 52.7,
+          "to": 17.9,
+          "orb": 36.2,
+          "ftr": 36.1,
+          "ft_pct": 71.6
+        },
+        "opp_defense": {
+          "efg": 54.2,
+          "to": 15.7,
+          "orb": 32.3,
+          "ftr": 33.5
+        }
+      },
+      "away": {
+        "team": "Detroit Mercy",
+        "conf": "Horz",
+        "rank": 346,
+        "adj_o": 98.7,
+        "adj_d": 117.6,
+        "net": -18.9,
+        "tempo": 69.1,
+        "tempo_momentum": -0.5,
+        "offense": {
+          "efg": 46.1,
+          "to": 19,
+          "orb": 32.8,
+          "ftr": 34.8,
+          "ft_pct": 69.9
+        },
+        "opp_defense": {
+          "efg": 49.6,
+          "to": 18.1,
+          "orb": 30.2,
+          "ftr": 35.1
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_san-francisco_tulsa",
+      "tip_utc": "2026-12-21T21:00:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 66.4,
+        "away": 69.6,
+        "margin": -3.2,
+        "total": 135.9,
+        "p_home_win": 0.387,
+        "total_sd": 16.4,
+        "p_over": 0.45
+      },
+      "market": {
+        "spread": 3.5,
+        "total": 138,
+        "p_home": 0.386,
+        "sources": 3,
+        "used": "spread: dk pm ks | total: dk pm ks | win: pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "San Francisco",
+        "conf": "WCC",
+        "rank": 116,
+        "adj_o": 106.6,
+        "adj_d": 102.5,
+        "net": 4.1,
+        "tempo": 66,
+        "tempo_momentum": -0.6,
+        "offense": {
+          "efg": 49.2,
+          "to": 18.9,
+          "orb": 34.8,
+          "ftr": 42.8,
+          "ft_pct": 68.1
+        },
+        "opp_defense": {
+          "efg": 49.2,
+          "to": 17.3,
+          "orb": 29.3,
+          "ftr": 36.3
+        }
+      },
+      "away": {
+        "team": "Tulsa",
+        "conf": "Amer",
+        "rank": 100,
+        "adj_o": 111.9,
+        "adj_d": 103.7,
+        "net": 8.2,
+        "tempo": 67.1,
+        "tempo_momentum": -0.1,
+        "offense": {
+          "efg": 51.5,
+          "to": 18.9,
+          "orb": 34.1,
+          "ftr": 42.9,
+          "ft_pct": 72.6
+        },
+        "opp_defense": {
+          "efg": 49.6,
+          "to": 19.2,
+          "orb": 30.2,
+          "ftr": 35.8
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_vanderbilt_milwaukee",
+      "tip_utc": "2026-12-21T22:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 92.1,
+        "away": 60.1,
+        "margin": 32,
+        "total": 152.2,
+        "p_home_win": 0.998,
+        "total_sd": 16.4,
+        "p_over": 0.443
+      },
+      "market": {
+        "spread": -32.5,
+        "total": 154.5,
+        "p_home": 0.992,
+        "sources": 3,
+        "used": "spread: dk pm ks | total: dk pm ks | win: pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Vanderbilt",
+        "conf": "SEC",
+        "rank": 9,
+        "adj_o": 124.1,
+        "adj_d": 92.9,
+        "net": 31.2,
+        "tempo": 69.3,
+        "tempo_momentum": 0.3,
+        "offense": {
+          "efg": 57,
+          "to": 16.3,
+          "orb": 35.6,
+          "ftr": 36,
+          "ft_pct": 67.8
+        },
+        "opp_defense": {
+          "efg": 53.3,
+          "to": 16,
+          "orb": 32.7,
+          "ftr": 34.7
+        }
+      },
+      "away": {
+        "team": "Milwaukee",
+        "conf": "Horz",
+        "rank": 251,
+        "adj_o": 104.4,
+        "adj_d": 113.4,
+        "net": -9.1,
+        "tempo": 67.4,
+        "tempo_momentum": -2,
+        "offense": {
+          "efg": 50.5,
+          "to": 17.3,
+          "orb": 29.6,
+          "ftr": 30.5,
+          "ft_pct": 71.7
+        },
+        "opp_defense": {
+          "efg": 45.5,
+          "to": 19.3,
+          "orb": 29.4,
+          "ftr": 33.7
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_boise-st_santa-clara",
+      "tip_utc": "2026-12-21T22:30:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 85.4,
+        "away": 81,
+        "margin": 4.3,
+        "total": 166.4,
+        "p_home_win": 0.652,
+        "total_sd": 16.4,
+        "p_over": 0.474
+      },
+      "market": {
+        "spread": -4.5,
+        "total": 167.5,
+        "p_home": 0.636,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Boise St.",
+        "conf": "P12",
+        "rank": 77,
+        "adj_o": 115.6,
+        "adj_d": 100.8,
+        "net": 14.8,
+        "tempo": 72.5,
+        "tempo_momentum": -0.5,
+        "offense": {
+          "efg": 52.9,
+          "to": 15.8,
+          "orb": 31.5,
+          "ftr": 35.5,
+          "ft_pct": 72.1
+        },
+        "opp_defense": {
+          "efg": 50.3,
+          "to": 18.2,
+          "orb": 30.8,
+          "ftr": 39.6
+        }
+      },
+      "away": {
+        "team": "Santa Clara",
+        "conf": "WCC",
+        "rank": 95,
+        "adj_o": 114.7,
+        "adj_d": 104.5,
+        "net": 10.2,
+        "tempo": 71.3,
+        "tempo_momentum": -0.1,
+        "offense": {
+          "efg": 52.7,
+          "to": 19,
+          "orb": 35.1,
+          "ftr": 33.2,
+          "ft_pct": 75.2
+        },
+        "opp_defense": {
+          "efg": 52.5,
+          "to": 21.2,
+          "orb": 29.5,
+          "ftr": 33.2
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_iowa-st_northern-arizona",
+      "tip_utc": "2026-12-21T23:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 82.7,
+        "away": 55,
+        "margin": 27.7,
+        "total": 137.7,
+        "p_home_win": 0.994,
+        "total_sd": 16.4,
+        "p_over": 0.506
+      },
+      "market": {
+        "spread": -28.5,
+        "total": 137.5,
+        "p_home": 0.995,
+        "sources": 2,
+        "used": "spread: dk ks | total: dk ks | win: ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Iowa St.",
+        "conf": "B12",
+        "rank": 10,
+        "adj_o": 117.8,
+        "adj_d": 87.2,
+        "net": 30.6,
+        "tempo": 68,
+        "tempo_momentum": 0.4,
+        "offense": {
+          "efg": 51.2,
+          "to": 18.3,
+          "orb": 36.4,
+          "ftr": 35.7,
+          "ft_pct": 69.9
+        },
+        "opp_defense": {
+          "efg": 54.5,
+          "to": 16.1,
+          "orb": 30.5,
+          "ftr": 32.4
+        }
+      },
+      "away": {
+        "team": "Northern Arizona",
+        "conf": "BSky",
+        "rank": 212,
+        "adj_o": 108,
+        "adj_d": 113.9,
+        "net": -5.9,
+        "tempo": 64.7,
+        "tempo_momentum": 0.5,
+        "offense": {
+          "efg": 53.8,
+          "to": 19.5,
+          "orb": 30.8,
+          "ftr": 38.1,
+          "ft_pct": 72.1
+        },
+        "opp_defense": {
+          "efg": 47.6,
+          "to": 24.1,
+          "orb": 31.2,
+          "ftr": 36.5
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_purdue_cal-baptist",
+      "tip_utc": "2026-12-21T23:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 79.8,
+        "away": 56.6,
+        "margin": 23.2,
+        "total": 136.4,
+        "p_home_win": 0.982,
+        "total_sd": 16.4,
+        "p_over": 0.449
+      },
+      "market": {
+        "spread": -22.5,
+        "total": 138.5,
+        "p_home": 0.965,
+        "sources": 2,
+        "used": "dk pm",
+        "note": ""
+      },
+      "home": {
+        "team": "Purdue",
+        "conf": "B10",
+        "rank": 41,
+        "adj_o": 120.7,
+        "adj_d": 100.2,
+        "net": 20.5,
+        "tempo": 63.1,
+        "tempo_momentum": -1.2,
+        "offense": {
+          "efg": 54.2,
+          "to": 17.7,
+          "orb": 33.7,
+          "ftr": 32.3,
+          "ft_pct": 73.8
+        },
+        "opp_defense": {
+          "efg": 52.9,
+          "to": 16.6,
+          "orb": 31.6,
+          "ftr": 29.2
+        }
+      },
+      "away": {
+        "team": "Cal Baptist",
+        "conf": "BW",
+        "rank": 282,
+        "adj_o": 102.6,
+        "adj_d": 113.9,
+        "net": -11.2,
+        "tempo": 65.8,
+        "tempo_momentum": 0.6,
+        "offense": {
+          "efg": 48.6,
+          "to": 17.6,
+          "orb": 29,
+          "ftr": 37.1,
+          "ft_pct": 72.3
+        },
+        "opp_defense": {
+          "efg": 50.5,
+          "to": 16.1,
+          "orb": 26.7,
+          "ftr": 30.5
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_virginia-tech_vmi",
+      "tip_utc": "2026-12-21T23:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 88.2,
+        "away": 60.9,
+        "margin": 27.3,
+        "total": 149.1,
+        "p_home_win": 0.993,
+        "total_sd": 16.4,
+        "p_over": 0.514
+      },
+      "market": {
+        "spread": -27.5,
+        "total": 148.5,
+        "p_home": 0.978,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Virginia Tech",
+        "conf": "ACC",
+        "rank": 44,
+        "adj_o": 117.7,
+        "adj_d": 97.4,
+        "net": 20.3,
+        "tempo": 68,
+        "tempo_momentum": -1,
+        "offense": {
+          "efg": 53,
+          "to": 16.5,
+          "orb": 35.4,
+          "ftr": 33.3,
+          "ft_pct": 71.7
+        },
+        "opp_defense": {
+          "efg": 52.3,
+          "to": 18.2,
+          "orb": 31.1,
+          "ftr": 34.8
+        }
+      },
+      "away": {
+        "team": "VMI",
+        "conf": "SC",
+        "rank": 296,
+        "adj_o": 101.6,
+        "adj_d": 114.5,
+        "net": -12.9,
+        "tempo": 68.6,
+        "tempo_momentum": -1,
+        "offense": {
+          "efg": 48.4,
+          "to": 17.6,
+          "orb": 30.7,
+          "ftr": 38.2,
+          "ft_pct": 74
+        },
+        "opp_defense": {
+          "efg": 51.7,
+          "to": 21.7,
+          "orb": 30.3,
+          "ftr": 36.8
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_george-washington_utah-st",
+      "tip_utc": "2026-12-21T23:30:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 73.3,
+        "away": 82.9,
+        "margin": -9.6,
+        "total": 156.2,
+        "p_home_win": 0.194,
+        "total_sd": 16.4,
+        "p_over": 0.516
+      },
+      "market": {
+        "spread": 9,
+        "total": 155.5,
+        "p_home": 0.208,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "George Washington",
+        "conf": "A10",
+        "rank": 80,
+        "adj_o": 113.5,
+        "adj_d": 100,
+        "net": 13.5,
+        "tempo": 68.7,
+        "tempo_momentum": -0.1,
+        "offense": {
+          "efg": 52.5,
+          "to": 17.5,
+          "orb": 36.4,
+          "ftr": 33.6,
+          "ft_pct": 72.3
+        },
+        "opp_defense": {
+          "efg": 48,
+          "to": 18.1,
+          "orb": 28.3,
+          "ftr": 29.3
+        }
+      },
+      "away": {
+        "team": "Utah St.",
+        "conf": "P12",
+        "rank": 22,
+        "adj_o": 125.6,
+        "adj_d": 97.9,
+        "net": 27.7,
+        "tempo": 70.5,
+        "tempo_momentum": -0.3,
+        "offense": {
+          "efg": 58.5,
+          "to": 15.5,
+          "orb": 34.4,
+          "ftr": 30.8,
+          "ft_pct": 69.6
+        },
+        "opp_defense": {
+          "efg": 47.9,
+          "to": 19.4,
+          "orb": 30,
+          "ftr": 33.2
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_duke_texas-tech",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 68.8,
+        "away": 68.9,
+        "margin": -0.2,
+        "total": 137.7,
+        "p_home_win": 0.494,
+        "total_sd": 16.4,
+        "p_over": 0.432
+      },
+      "market": {
+        "spread": -3.5,
+        "total": 140.5,
+        "p_home": 0.615,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Duke",
+        "conf": "ACC",
+        "rank": 6,
+        "adj_o": 123,
+        "adj_d": 91.2,
+        "net": 31.8,
+        "tempo": 69.9,
+        "tempo_momentum": -1.6,
+        "offense": {
+          "efg": 52.5,
+          "to": 18.3,
+          "orb": 37,
+          "ftr": 43.6,
+          "ft_pct": 72.5
+        },
+        "opp_defense": {
+          "efg": 46.9,
+          "to": 23.1,
+          "orb": 29.7,
+          "ftr": 36
+        }
+      },
+      "away": {
+        "team": "Texas Tech",
+        "conf": "B12",
+        "rank": 11,
+        "adj_o": 119.6,
+        "adj_d": 89.1,
+        "net": 30.4,
+        "tempo": 66,
+        "tempo_momentum": -1.1,
+        "offense": {
+          "efg": 51.1,
+          "to": 17.6,
+          "orb": 34.9,
+          "ftr": 36,
+          "ft_pct": 72.1
+        },
+        "opp_defense": {
+          "efg": 45.5,
+          "to": 18.8,
+          "orb": 28.1,
+          "ftr": 32.2
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_florida_florida-a-m",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 98.2,
+        "away": 53.1,
+        "margin": 45,
+        "total": 151.3,
+        "p_home_win": 1,
+        "total_sd": 16.4,
+        "p_over": 0.592
+      },
+      "market": {
+        "spread": -48.5,
+        "total": 147.5,
+        "p_home": 0.992,
+        "sources": 3,
+        "used": "spread: dk pm ks | total: dk pm ks | win: pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Florida",
+        "conf": "SEC",
+        "rank": 7,
+        "adj_o": 128.6,
+        "adj_d": 96.9,
+        "net": 31.7,
+        "tempo": 67.1,
+        "tempo_momentum": -0.2,
+        "offense": {
+          "efg": 56,
+          "to": 18.5,
+          "orb": 38.4,
+          "ftr": 41.4,
+          "ft_pct": 70.3
+        },
+        "opp_defense": {
+          "efg": 52.6,
+          "to": 16.7,
+          "orb": 37.2,
+          "ftr": 33.1
+        }
+      },
+      "away": {
+        "team": "Florida A&M",
+        "conf": "SWAC",
+        "rank": 363,
+        "adj_o": 88.5,
+        "adj_d": 116.8,
+        "net": -28.2,
+        "tempo": 69.6,
+        "tempo_momentum": -1.2,
+        "offense": {
+          "efg": 45.9,
+          "to": 20.1,
+          "orb": 27.6,
+          "ftr": 32.6,
+          "ft_pct": 62.6
+        },
+        "opp_defense": {
+          "efg": 49,
+          "to": 16.5,
+          "orb": 26.1,
+          "ftr": 32.3
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_florida-gulf-coast_abilene-christian",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 78.8,
+        "away": 72.1,
+        "margin": 6.7,
+        "total": 150.9,
+        "p_home_win": 0.726,
+        "total_sd": 16.4,
+        "p_over": 0.559
+      },
+      "market": {
+        "spread": -4.5,
+        "total": 148.5,
+        "p_home": 0.648,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Florida Gulf Coast",
+        "conf": "ASun",
+        "rank": 197,
+        "adj_o": 107,
+        "adj_d": 111.5,
+        "net": -4.5,
+        "tempo": 68,
+        "tempo_momentum": 0.5,
+        "offense": {
+          "efg": 52.2,
+          "to": 17.7,
+          "orb": 29.9,
+          "ftr": 30.6,
+          "ft_pct": 74.5
+        },
+        "opp_defense": {
+          "efg": 54.1,
+          "to": 18.6,
+          "orb": 33.3,
+          "ftr": 43.2
+        }
+      },
+      "away": {
+        "team": "Abilene Christian",
+        "conf": "UAC",
+        "rank": 243,
+        "adj_o": 105.8,
+        "adj_d": 114.2,
+        "net": -8.3,
+        "tempo": 67.7,
+        "tempo_momentum": 0.2,
+        "offense": {
+          "efg": 51,
+          "to": 17.3,
+          "orb": 30.8,
+          "ftr": 37,
+          "ft_pct": 71.5
+        },
+        "opp_defense": {
+          "efg": 51.8,
+          "to": 16.1,
+          "orb": 30.3,
+          "ftr": 37.8
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_high-point_loyola-md",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 87,
+        "away": 57,
+        "margin": 30,
+        "total": 143.9,
+        "p_home_win": 0.997,
+        "total_sd": 16.4,
+        "p_over": 0.367
+      },
+      "market": {
+        "spread": -30.5,
+        "total": 149.5,
+        "p_home": 0.99,
+        "sources": 2,
+        "used": "spread: dk pm | total: dk pm | win: pm",
+        "note": ""
+      },
+      "home": {
+        "team": "High Point",
+        "conf": "BSth",
+        "rank": 67,
+        "adj_o": 114.7,
+        "adj_d": 98.3,
+        "net": 16.4,
+        "tempo": 71,
+        "tempo_momentum": 1.9,
+        "offense": {
+          "efg": 51.4,
+          "to": 18.4,
+          "orb": 34.9,
+          "ftr": 39.1,
+          "ft_pct": 74
+        },
+        "opp_defense": {
+          "efg": 52.6,
+          "to": 15.9,
+          "orb": 31.4,
+          "ftr": 29.8
+        }
+      },
+      "away": {
+        "team": "Loyola MD",
+        "conf": "Pat",
+        "rank": 357,
+        "adj_o": 92.4,
+        "adj_d": 114.6,
+        "net": -22.2,
+        "tempo": 66.5,
+        "tempo_momentum": -0.5,
+        "offense": {
+          "efg": 47.6,
+          "to": 19.1,
+          "orb": 28.9,
+          "ftr": 25.5,
+          "ft_pct": 70.2
+        },
+        "opp_defense": {
+          "efg": 49.1,
+          "to": 20.4,
+          "orb": 31,
+          "ftr": 33.1
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_hofstra_bucknell",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 68,
+        "away": 59.3,
+        "margin": 8.6,
+        "total": 127.3,
+        "p_home_win": 0.782,
+        "total_sd": 16.4,
+        "p_over": 0.399
+      },
+      "market": {
+        "spread": -6.5,
+        "total": 131.5,
+        "p_home": 0.719,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Hofstra",
+        "conf": "CAA",
+        "rank": 220,
+        "adj_o": 103,
+        "adj_d": 109.5,
+        "net": -6.5,
+        "tempo": 63.2,
+        "tempo_momentum": -1.2,
+        "offense": {
+          "efg": 51.3,
+          "to": 20.1,
+          "orb": 34.2,
+          "ftr": 27.9,
+          "ft_pct": 70.5
+        },
+        "opp_defense": {
+          "efg": 52.8,
+          "to": 19.5,
+          "orb": 36.9,
+          "ftr": 35.9
+        }
+      },
+      "away": {
+        "team": "Bucknell",
+        "conf": "Pat",
+        "rank": 310,
+        "adj_o": 97.6,
+        "adj_d": 112.6,
+        "net": -15,
+        "tempo": 66.3,
+        "tempo_momentum": -0.9,
+        "offense": {
+          "efg": 50.7,
+          "to": 19.6,
+          "orb": 28,
+          "ftr": 30.8,
+          "ft_pct": 69.5
+        },
+        "opp_defense": {
+          "efg": 51,
+          "to": 17.9,
+          "orb": 34.3,
+          "ftr": 36.9
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_howard_nebraska-omaha",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 72.3,
+        "away": 68.7,
+        "margin": 3.6,
+        "total": 141.1,
+        "p_home_win": 0.627,
+        "total_sd": 16.4,
+        "p_over": 0.49
+      },
+      "market": {
+        "spread": -3,
+        "total": 141.5,
+        "p_home": 0.604,
+        "sources": 2,
+        "used": "pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Howard",
+        "conf": "MEAC",
+        "rank": 217,
+        "adj_o": 100.9,
+        "adj_d": 107,
+        "net": -6.1,
+        "tempo": 70,
+        "tempo_momentum": 1.8,
+        "offense": {
+          "efg": 48.7,
+          "to": 19,
+          "orb": 32,
+          "ftr": 35.5,
+          "ft_pct": 66.3
+        },
+        "opp_defense": {
+          "efg": 51.3,
+          "to": 16.6,
+          "orb": 31.1,
+          "ftr": 37.4
+        }
+      },
+      "away": {
+        "team": "Nebraska Omaha",
+        "conf": "Sum",
+        "rank": 283,
+        "adj_o": 99.6,
+        "adj_d": 111.2,
+        "net": -11.5,
+        "tempo": 67.5,
+        "tempo_momentum": -0.1,
+        "offense": {
+          "efg": 48.2,
+          "to": 19.9,
+          "orb": 32.2,
+          "ftr": 36.4,
+          "ft_pct": 72.4
+        },
+        "opp_defense": {
+          "efg": 50.3,
+          "to": 19.1,
+          "orb": 33.4,
+          "ftr": 36.8
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_iowa_alabama",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 76.6,
+        "away": 78.4,
+        "margin": -1.8,
+        "total": 155,
+        "p_home_win": 0.437,
+        "total_sd": 16.4,
+        "p_over": 0.513
+      },
+      "market": {
+        "spread": 1.5,
+        "total": 154.5,
+        "p_home": 0.453,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Iowa",
+        "conf": "B10",
+        "rank": 38,
+        "adj_o": 122.2,
+        "adj_d": 99.7,
+        "net": 22.5,
+        "tempo": 61.6,
+        "tempo_momentum": -0.7,
+        "offense": {
+          "efg": 55.9,
+          "to": 17.2,
+          "orb": 34.5,
+          "ftr": 37.6,
+          "ft_pct": 70.7
+        },
+        "opp_defense": {
+          "efg": 48.4,
+          "to": 16.9,
+          "orb": 33.5,
+          "ftr": 35.8
+        }
+      },
+      "away": {
+        "team": "Alabama",
+        "conf": "SEC",
+        "rank": 27,
+        "adj_o": 126.4,
+        "adj_d": 100.8,
+        "net": 25.6,
+        "tempo": 73.5,
+        "tempo_momentum": 0.1,
+        "offense": {
+          "efg": 54,
+          "to": 17.1,
+          "orb": 33.7,
+          "ftr": 41.8,
+          "ft_pct": 76
+        },
+        "opp_defense": {
+          "efg": 49.2,
+          "to": 18.1,
+          "orb": 29,
+          "ftr": 34.4
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_monmouth_cornell",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 77.5,
+        "away": 77.3,
+        "margin": 0.2,
+        "total": 154.7,
+        "p_home_win": 0.506,
+        "total_sd": 16.4,
+        "p_over": 0.457
+      },
+      "market": {
+        "spread": -1.5,
+        "total": 156.5,
+        "p_home": 0.501,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Monmouth",
+        "conf": "CAA",
+        "rank": 252,
+        "adj_o": 99,
+        "adj_d": 108.1,
+        "net": -9.1,
+        "tempo": 68.5,
+        "tempo_momentum": -0.2,
+        "offense": {
+          "efg": 45.6,
+          "to": 17.8,
+          "orb": 29.8,
+          "ftr": 34.6,
+          "ft_pct": 73.7
+        },
+        "opp_defense": {
+          "efg": 50.3,
+          "to": 15.8,
+          "orb": 30.3,
+          "ftr": 36.5
+        }
+      },
+      "away": {
+        "team": "Cornell",
+        "conf": "Ivy",
+        "rank": 193,
+        "adj_o": 108.8,
+        "adj_d": 112.8,
+        "net": -4,
+        "tempo": 72.3,
+        "tempo_momentum": 1.4,
+        "offense": {
+          "efg": 53.8,
+          "to": 18.5,
+          "orb": 30.1,
+          "ftr": 29.2,
+          "ft_pct": 72.1
+        },
+        "opp_defense": {
+          "efg": 50.9,
+          "to": 17.7,
+          "orb": 30.8,
+          "ftr": 37
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_north-alabama_west-florida",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 74.9,
+        "away": 70.6,
+        "margin": 4.3,
+        "total": 145.6,
+        "p_home_win": 0.651,
+        "total_sd": 16.4,
+        "p_over": 0.478
+      },
+      "market": {
+        "spread": -2.5,
+        "total": 146.5,
+        "p_home": 0.579,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "North Alabama",
+        "conf": "UAC",
+        "rank": 287,
+        "adj_o": 101.1,
+        "adj_d": 113.2,
+        "net": -12.1,
+        "tempo": 70.4,
+        "tempo_momentum": 1,
+        "offense": {
+          "efg": 50.6,
+          "to": 18.7,
+          "orb": 27,
+          "ftr": 36.2,
+          "ft_pct": 73.8
+        },
+        "opp_defense": {
+          "efg": 55.2,
+          "to": 20.4,
+          "orb": 35.1,
+          "ftr": 43
+        }
+      },
+      "away": {
+        "team": "West Florida",
+        "conf": "ASun",
+        "rank": 295,
+        "adj_o": 101.8,
+        "adj_d": 114.5,
+        "net": -12.8,
+        "tempo": 65.5,
+        "tempo_momentum": -1.7,
+        "offense": {
+          "efg": 48.4,
+          "to": 18.1,
+          "orb": 30.4,
+          "ftr": 38.1,
+          "ft_pct": 72.7
+        },
+        "opp_defense": {
+          "efg": 53.8,
+          "to": 18.3,
+          "orb": 33.2,
+          "ftr": 38.3
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_northern-iowa_bradley",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 71.8,
+        "away": 64.6,
+        "margin": 7.2,
+        "total": 136.3,
+        "p_home_win": 0.742,
+        "total_sd": 16.4,
+        "p_over": 0.448
+      },
+      "market": {
+        "spread": -4,
+        "total": 138.5,
+        "p_home": 0.636,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Northern Iowa",
+        "conf": "MVC",
+        "rank": 189,
+        "adj_o": 108.1,
+        "adj_d": 111.6,
+        "net": -3.5,
+        "tempo": 67.7,
+        "tempo_momentum": -0.6,
+        "offense": {
+          "efg": 50.3,
+          "to": 18.7,
+          "orb": 31,
+          "ftr": 39.3,
+          "ft_pct": 71.8
+        },
+        "opp_defense": {
+          "efg": 51.1,
+          "to": 18.9,
+          "orb": 32.5,
+          "ftr": 35.8
+        }
+      },
+      "away": {
+        "team": "Bradley",
+        "conf": "MVC",
+        "rank": 262,
+        "adj_o": 98.2,
+        "adj_d": 108.1,
+        "net": -9.9,
+        "tempo": 65.2,
+        "tempo_momentum": 0.1,
+        "offense": {
+          "efg": 47.7,
+          "to": 20.2,
+          "orb": 30.6,
+          "ftr": 31.9,
+          "ft_pct": 71.8
+        },
+        "opp_defense": {
+          "efg": 52.6,
+          "to": 18.4,
+          "orb": 38,
+          "ftr": 37.9
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_pepperdine_quinnipiac",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 79.9,
+        "away": 66.7,
+        "margin": 13.2,
+        "total": 146.7,
+        "p_home_win": 0.882,
+        "total_sd": 16.4,
+        "p_over": 0.516
+      },
+      "market": {
+        "spread": -14.5,
+        "total": 146,
+        "p_home": 0.902,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Pepperdine",
+        "conf": "WCC",
+        "rank": 139,
+        "adj_o": 110.6,
+        "adj_d": 109.9,
+        "net": 0.7,
+        "tempo": 67,
+        "tempo_momentum": 0.1,
+        "offense": {
+          "efg": 52.8,
+          "to": 18.1,
+          "orb": 32.7,
+          "ftr": 42.7,
+          "ft_pct": 69.7
+        },
+        "opp_defense": {
+          "efg": 53.1,
+          "to": 16.2,
+          "orb": 32.5,
+          "ftr": 39.8
+        }
+      },
+      "away": {
+        "team": "Quinnipiac",
+        "conf": "Metro",
+        "rank": 294,
+        "adj_o": 99.8,
+        "adj_d": 112.4,
+        "net": -12.7,
+        "tempo": 68.5,
+        "tempo_momentum": 0.6,
+        "offense": {
+          "efg": 47.1,
+          "to": 17.7,
+          "orb": 31.8,
+          "ftr": 34.2,
+          "ft_pct": 70
+        },
+        "opp_defense": {
+          "efg": 51.2,
+          "to": 17,
+          "orb": 29.6,
+          "ftr": 37.1
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_pittsburgh_cleveland-st",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 89.1,
+        "away": 61.8,
+        "margin": 27.4,
+        "total": 150.9,
+        "p_home_win": 0.993,
+        "total_sd": 16.4,
+        "p_over": 0.558
+      },
+      "market": {
+        "spread": -25.5,
+        "total": 148.5,
+        "p_home": 0.979,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Pittsburgh",
+        "conf": "ACC",
+        "rank": 48,
+        "adj_o": 116.1,
+        "adj_d": 96.3,
+        "net": 19.8,
+        "tempo": 69.3,
+        "tempo_momentum": -0.2,
+        "offense": {
+          "efg": 54.2,
+          "to": 17,
+          "orb": 30.6,
+          "ftr": 36.7,
+          "ft_pct": 72.1
+        },
+        "opp_defense": {
+          "efg": 54.6,
+          "to": 16.8,
+          "orb": 30.1,
+          "ftr": 31.6
+        }
+      },
+      "away": {
+        "team": "Cleveland St.",
+        "conf": "Horz",
+        "rank": 302,
+        "adj_o": 102.1,
+        "adj_d": 115.8,
+        "net": -13.7,
+        "tempo": 68.3,
+        "tempo_momentum": 2.7,
+        "offense": {
+          "efg": 50.6,
+          "to": 19.2,
+          "orb": 30.3,
+          "ftr": 35.1,
+          "ft_pct": 69.2
+        },
+        "opp_defense": {
+          "efg": 48.4,
+          "to": 20,
+          "orb": 30,
+          "ftr": 32.9
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_richmond_lafayette",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 80.2,
+        "away": 66.7,
+        "margin": 13.4,
+        "total": 146.9,
+        "p_home_win": 0.887,
+        "total_sd": 16.4,
+        "p_over": 0.51
+      },
+      "market": {
+        "spread": -13.5,
+        "total": 146.5,
+        "p_home": 0.882,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Richmond",
+        "conf": "A10",
+        "rank": 131,
+        "adj_o": 110.9,
+        "adj_d": 109.1,
+        "net": 1.9,
+        "tempo": 68.6,
+        "tempo_momentum": 0.5,
+        "offense": {
+          "efg": 53.1,
+          "to": 16.5,
+          "orb": 29.7,
+          "ftr": 31,
+          "ft_pct": 73.9
+        },
+        "opp_defense": {
+          "efg": 51.1,
+          "to": 18.3,
+          "orb": 32.6,
+          "ftr": 36.6
+        }
+      },
+      "away": {
+        "team": "Lafayette",
+        "conf": "Pat",
+        "rank": 285,
+        "adj_o": 99.1,
+        "adj_d": 110.9,
+        "net": -11.8,
+        "tempo": 67.8,
+        "tempo_momentum": -0.4,
+        "offense": {
+          "efg": 49.8,
+          "to": 18.3,
+          "orb": 30.6,
+          "ftr": 29.4,
+          "ft_pct": 69.7
+        },
+        "opp_defense": {
+          "efg": 52.2,
+          "to": 19.7,
+          "orb": 32.5,
+          "ftr": 32.4
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_stetson_tarleton-st",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 74.1,
+        "away": 72.5,
+        "margin": 1.6,
+        "total": 146.5,
+        "p_home_win": 0.559,
+        "total_sd": 16.4,
+        "p_over": 0.501
+      },
+      "market": {
+        "spread": 1.5,
+        "total": 146.5,
+        "p_home": 0.492,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Stetson",
+        "conf": "ASun",
+        "rank": 298,
+        "adj_o": 103.1,
+        "adj_d": 116,
+        "net": -12.9,
+        "tempo": 68.2,
+        "tempo_momentum": 1.7,
+        "offense": {
+          "efg": 51.5,
+          "to": 18.2,
+          "orb": 28.7,
+          "ftr": 33.3,
+          "ft_pct": 64.7
+        },
+        "opp_defense": {
+          "efg": 50.4,
+          "to": 18.4,
+          "orb": 34.9,
+          "ftr": 38.4
+        }
+      },
+      "away": {
+        "team": "Tarleton St.",
+        "conf": "UAC",
+        "rank": 264,
+        "adj_o": 99.9,
+        "adj_d": 109.9,
+        "net": -10,
+        "tempo": 68.8,
+        "tempo_momentum": -0.4,
+        "offense": {
+          "efg": 51.7,
+          "to": 19.1,
+          "orb": 26.3,
+          "ftr": 38.6,
+          "ft_pct": 65.5
+        },
+        "opp_defense": {
+          "efg": 55.2,
+          "to": 16.7,
+          "orb": 34,
+          "ftr": 33.1
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_west-georgia_queens",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 78.8,
+        "away": 86.6,
+        "margin": -7.8,
+        "total": 165.4,
+        "p_home_win": 0.24,
+        "total_sd": 16.4,
+        "p_over": 0.547
+      },
+      "market": {
+        "spread": 6.5,
+        "total": 163.5,
+        "p_home": 0.309,
+        "sources": 2,
+        "used": "dk ks",
+        "note": ""
+      },
+      "home": {
+        "team": "West Georgia",
+        "conf": "UAC",
+        "rank": 316,
+        "adj_o": 97.8,
+        "adj_d": 113.2,
+        "net": -15.5,
+        "tempo": 72,
+        "tempo_momentum": 1.2,
+        "offense": {
+          "efg": 46.7,
+          "to": 19.6,
+          "orb": 36,
+          "ftr": 31.6,
+          "ft_pct": 66.6
+        },
+        "opp_defense": {
+          "efg": 55.4,
+          "to": 18.6,
+          "orb": 34.2,
+          "ftr": 30.4
+        }
+      },
+      "away": {
+        "team": "Queens",
+        "conf": "ASun",
+        "rank": 149,
+        "adj_o": 112.9,
+        "adj_d": 112.7,
+        "net": 0.2,
+        "tempo": 71.1,
+        "tempo_momentum": -0.2,
+        "offense": {
+          "efg": 52.6,
+          "to": 18.4,
+          "orb": 32.9,
+          "ftr": 38,
+          "ft_pct": 73.6
+        },
+        "opp_defense": {
+          "efg": 52.8,
+          "to": 16.4,
+          "orb": 30.8,
+          "ftr": 38.2
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_west-virginia_south-carolina-st",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 86.1,
+        "away": 53.8,
+        "margin": 32.3,
+        "total": 139.9,
+        "p_home_win": 0.998,
+        "total_sd": 16.4,
+        "p_over": 0.558
+      },
+      "market": {
+        "spread": -36,
+        "total": 137.5,
+        "p_home": 0.992,
+        "sources": 3,
+        "used": "spread: dk pm ks | total: dk pm ks | win: pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "West Virginia",
+        "conf": "B12",
+        "rank": 16,
+        "adj_o": 123.8,
+        "adj_d": 94.8,
+        "net": 29,
+        "tempo": 64.4,
+        "tempo_momentum": -1.9,
+        "offense": {
+          "efg": 54,
+          "to": 16.1,
+          "orb": 37,
+          "ftr": 37.5,
+          "ft_pct": 74
+        },
+        "opp_defense": {
+          "efg": 52.8,
+          "to": 19.8,
+          "orb": 32.5,
+          "ftr": 41.9
+        }
+      },
+      "away": {
+        "team": "South Carolina St.",
+        "conf": "MEAC",
+        "rank": 319,
+        "adj_o": 93.7,
+        "adj_d": 109.9,
+        "net": -16.2,
+        "tempo": 70.3,
+        "tempo_momentum": -0.2,
+        "offense": {
+          "efg": 46.1,
+          "to": 18.6,
+          "orb": 31.6,
+          "ftr": 30.1,
+          "ft_pct": 68.8
+        },
+        "opp_defense": {
+          "efg": 49.3,
+          "to": 21.7,
+          "orb": 30.3,
+          "ftr": 32.6
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_wichita-st_jacksonville-st",
+      "tip_utc": "2026-12-22T00:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 83.1,
+        "away": 63.4,
+        "margin": 19.8,
+        "total": 146.5,
+        "p_home_win": 0.963,
+        "total_sd": 16.4,
+        "p_over": 0.548
+      },
+      "market": {
+        "spread": -15.5,
+        "total": 144.5,
+        "p_home": 0.917,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Wichita St.",
+        "conf": "Amer",
+        "rank": 69,
+        "adj_o": 117.3,
+        "adj_d": 101.3,
+        "net": 16,
+        "tempo": 68.3,
+        "tempo_momentum": -0.7,
+        "offense": {
+          "efg": 53.1,
+          "to": 16.5,
+          "orb": 34.7,
+          "ftr": 34.9,
+          "ft_pct": 70.3
+        },
+        "opp_defense": {
+          "efg": 53,
+          "to": 16.8,
+          "orb": 31.9,
+          "ftr": 32.8
+        }
+      },
+      "away": {
+        "team": "Jacksonville St.",
+        "conf": "CUSA",
+        "rank": 254,
+        "adj_o": 105.1,
+        "adj_d": 114.3,
+        "net": -9.1,
+        "tempo": 65.1,
+        "tempo_momentum": 0.1,
+        "offense": {
+          "efg": 51.6,
+          "to": 19.3,
+          "orb": 32.3,
+          "ftr": 35.7,
+          "ft_pct": 70.5
+        },
+        "opp_defense": {
+          "efg": 48.1,
+          "to": 16.1,
+          "orb": 26.8,
+          "ftr": 33.2
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_east-texas-a-m_mcneese-st",
+      "tip_utc": "2026-12-22T00:30:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 69.6,
+        "away": 77.7,
+        "margin": -8.1,
+        "total": 147.3,
+        "p_home_win": 0.232,
+        "total_sd": 16.4,
+        "p_over": 0.471
+      },
+      "market": {
+        "spread": 10.5,
+        "total": 148.5,
+        "p_home": 0.17,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "East Texas A&M",
+        "conf": "Slnd",
+        "rank": 292,
+        "adj_o": 101.7,
+        "adj_d": 114.2,
+        "net": -12.5,
+        "tempo": 68.8,
+        "tempo_momentum": 1.3,
+        "offense": {
+          "efg": 50.2,
+          "to": 21.4,
+          "orb": 34.5,
+          "ftr": 33.5,
+          "ft_pct": 70.3
+        },
+        "opp_defense": {
+          "efg": 50.7,
+          "to": 20.8,
+          "orb": 36.4,
+          "ftr": 39.1
+        }
+      },
+      "away": {
+        "team": "McNeese St.",
+        "conf": "Slnd",
+        "rank": 118,
+        "adj_o": 111.7,
+        "adj_d": 107.7,
+        "net": 4,
+        "tempo": 66.4,
+        "tempo_momentum": -0.5,
+        "offense": {
+          "efg": 51.7,
+          "to": 16.2,
+          "orb": 34.9,
+          "ftr": 30.9,
+          "ft_pct": 69.4
+        },
+        "opp_defense": {
+          "efg": 53.3,
+          "to": 17.4,
+          "orb": 35.7,
+          "ftr": 36.7
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_northwestern-st_southeastern-louisiana",
+      "tip_utc": "2026-12-22T00:30:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 67.8,
+        "away": 63.9,
+        "margin": 3.9,
+        "total": 131.8,
+        "p_home_win": 0.638,
+        "total_sd": 16.4,
+        "p_over": 0.434
+      },
+      "market": {
+        "spread": -2.5,
+        "total": 134.5,
+        "p_home": 0.585,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Northwestern St.",
+        "conf": "Slnd",
+        "rank": 248,
+        "adj_o": 101,
+        "adj_d": 109.9,
+        "net": -8.9,
+        "tempo": 64.3,
+        "tempo_momentum": -1.9,
+        "offense": {
+          "efg": 49.1,
+          "to": 17.3,
+          "orb": 29.5,
+          "ftr": 39.9,
+          "ft_pct": 68.6
+        },
+        "opp_defense": {
+          "efg": 53.2,
+          "to": 18.6,
+          "orb": 36.1,
+          "ftr": 38.3
+        }
+      },
+      "away": {
+        "team": "Southeastern Louisiana",
+        "conf": "Slnd",
+        "rank": 278,
+        "adj_o": 101.7,
+        "adj_d": 112.7,
+        "net": -10.9,
+        "tempo": 66.6,
+        "tempo_momentum": -0.4,
+        "offense": {
+          "efg": 49.3,
+          "to": 18.9,
+          "orb": 33.3,
+          "ftr": 33.7,
+          "ft_pct": 67.7
+        },
+        "opp_defense": {
+          "efg": 50.9,
+          "to": 18.2,
+          "orb": 32.3,
+          "ftr": 38.4
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_ut-rio-grande-valley_lamar",
+      "tip_utc": "2026-12-22T00:30:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 76.3,
+        "away": 76.7,
+        "margin": -0.4,
+        "total": 153,
+        "p_home_win": 0.486,
+        "total_sd": 16.4,
+        "p_over": 0.489
+      },
+      "market": {
+        "spread": -1.5,
+        "total": 153.5,
+        "p_home": 0.555,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "UT Rio Grande Valley",
+        "conf": "Slnd",
+        "rank": 236,
+        "adj_o": 103.6,
+        "adj_d": 111,
+        "net": -7.5,
+        "tempo": 65.3,
+        "tempo_momentum": -0.5,
+        "offense": {
+          "efg": 48.9,
+          "to": 17.9,
+          "orb": 33.5,
+          "ftr": 40.4,
+          "ft_pct": 67.9
+        },
+        "opp_defense": {
+          "efg": 54.5,
+          "to": 22.3,
+          "orb": 35.5,
+          "ftr": 37.1
+        }
+      },
+      "away": {
+        "team": "Lamar",
+        "conf": "Slnd",
+        "rank": 166,
+        "adj_o": 107.4,
+        "adj_d": 109.1,
+        "net": -1.7,
+        "tempo": 73.8,
+        "tempo_momentum": 1.1,
+        "offense": {
+          "efg": 52.1,
+          "to": 17.3,
+          "orb": 30.8,
+          "ftr": 34.6,
+          "ft_pct": 70.3
+        },
+        "opp_defense": {
+          "efg": 51.3,
+          "to": 18.4,
+          "orb": 34.3,
+          "ftr": 39.3
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_austin-peay_lipscomb",
+      "tip_utc": "2026-12-22T01:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 81.2,
+        "away": 75.8,
+        "margin": 5.4,
+        "total": 157,
+        "p_home_win": 0.685,
+        "total_sd": 16.4,
+        "p_over": 0.416
+      },
+      "market": {
+        "spread": -5.5,
+        "total": 160.5,
+        "p_home": 0.666,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Austin Peay",
+        "conf": "UAC",
+        "rank": 216,
+        "adj_o": 101.5,
+        "adj_d": 107.6,
+        "net": -6.1,
+        "tempo": 70.2,
+        "tempo_momentum": 0.7,
+        "offense": {
+          "efg": 47.2,
+          "to": 18.7,
+          "orb": 30.9,
+          "ftr": 36.8,
+          "ft_pct": 72.6
+        },
+        "opp_defense": {
+          "efg": 53.8,
+          "to": 16.4,
+          "orb": 34.2,
+          "ftr": 31.1
+        }
+      },
+      "away": {
+        "team": "Lipscomb",
+        "conf": "ASun",
+        "rank": 241,
+        "adj_o": 106.4,
+        "adj_d": 114.1,
+        "net": -7.7,
+        "tempo": 71.3,
+        "tempo_momentum": 0.7,
+        "offense": {
+          "efg": 51.1,
+          "to": 18,
+          "orb": 26.5,
+          "ftr": 32.4,
+          "ft_pct": 74.2
+        },
+        "opp_defense": {
+          "efg": 51.6,
+          "to": 18.8,
+          "orb": 32.5,
+          "ftr": 35.9
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_kansas-st_lindenwood",
+      "tip_utc": "2026-12-22T01:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 85.7,
+        "away": 64.7,
+        "margin": 21,
+        "total": 150.4,
+        "p_home_win": 0.971,
+        "total_sd": 16.4,
+        "p_over": 0.448
+      },
+      "market": {
+        "spread": -18.5,
+        "total": 152.5,
+        "p_home": 0.939,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Kansas St.",
+        "conf": "B12",
+        "rank": 99,
+        "adj_o": 110.7,
+        "adj_d": 102.1,
+        "net": 8.6,
+        "tempo": 71,
+        "tempo_momentum": 0.8,
+        "offense": {
+          "efg": 51.4,
+          "to": 18.3,
+          "orb": 30.3,
+          "ftr": 30.8,
+          "ft_pct": 73.9
+        },
+        "opp_defense": {
+          "efg": 49.4,
+          "to": 17.1,
+          "orb": 31.3,
+          "ftr": 40.2
+        }
+      },
+      "away": {
+        "team": "Lindenwood",
+        "conf": "OVC",
+        "rank": 313,
+        "adj_o": 95.8,
+        "adj_d": 110.9,
+        "net": -15.1,
+        "tempo": 70.3,
+        "tempo_momentum": 0.3,
+        "offense": {
+          "efg": 48.4,
+          "to": 20.9,
+          "orb": 32.8,
+          "ftr": 35.3,
+          "ft_pct": 66.8
+        },
+        "opp_defense": {
+          "efg": 51.8,
+          "to": 18.4,
+          "orb": 29.1,
+          "ftr": 33.8
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_north-carolina_the-citadel",
+      "tip_utc": "2026-12-22T01:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 88.9,
+        "away": 60,
+        "margin": 28.9,
+        "total": 148.9,
+        "p_home_win": 0.995,
+        "total_sd": 16.4,
+        "p_over": 0.436
+      },
+      "market": {
+        "spread": -26.5,
+        "total": 151.5,
+        "p_home": 0.978,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "North Carolina",
+        "conf": "ACC",
+        "rank": 60,
+        "adj_o": 115.3,
+        "adj_d": 97.6,
+        "net": 17.7,
+        "tempo": 71.8,
+        "tempo_momentum": 1.2,
+        "offense": {
+          "efg": 52.3,
+          "to": 16.6,
+          "orb": 32.1,
+          "ftr": 34.5,
+          "ft_pct": 70.3
+        },
+        "opp_defense": {
+          "efg": 53.1,
+          "to": 16.9,
+          "orb": 32.8,
+          "ftr": 30.1
+        }
+      },
+      "away": {
+        "team": "The Citadel",
+        "conf": "SC",
+        "rank": 338,
+        "adj_o": 97.1,
+        "adj_d": 115.4,
+        "net": -18.3,
+        "tempo": 66.4,
+        "tempo_momentum": 0.6,
+        "offense": {
+          "efg": 50.8,
+          "to": 21.6,
+          "orb": 31.3,
+          "ftr": 38,
+          "ft_pct": 69.6
+        },
+        "opp_defense": {
+          "efg": 47.6,
+          "to": 17.6,
+          "orb": 32.7,
+          "ftr": 29.1
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_oregon-st_new-mexico",
+      "tip_utc": "2026-12-22T01:00:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 81.7,
+        "away": 83.8,
+        "margin": -2,
+        "total": 165.5,
+        "p_home_win": 0.427,
+        "total_sd": 16.4,
+        "p_over": 0.499
+      },
+      "market": {
+        "spread": 1.5,
+        "total": 165.5,
+        "p_home": 0.47,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Oregon St.",
+        "conf": "P12",
+        "rank": 89,
+        "adj_o": 117,
+        "adj_d": 105.2,
+        "net": 11.8,
+        "tempo": 71.3,
+        "tempo_momentum": 0.3,
+        "offense": {
+          "efg": 55.4,
+          "to": 16.8,
+          "orb": 32.6,
+          "ftr": 42.5,
+          "ft_pct": 78.8
+        },
+        "opp_defense": {
+          "efg": 51,
+          "to": 19,
+          "orb": 29.3,
+          "ftr": 37.4
+        }
+      },
+      "away": {
+        "team": "New Mexico",
+        "conf": "MWC",
+        "rank": 72,
+        "adj_o": 117.6,
+        "adj_d": 102,
+        "net": 15.6,
+        "tempo": 70.1,
+        "tempo_momentum": 0.3,
+        "offense": {
+          "efg": 53.2,
+          "to": 16.5,
+          "orb": 31.8,
+          "ftr": 41.1,
+          "ft_pct": 71.1
+        },
+        "opp_defense": {
+          "efg": 48.5,
+          "to": 16.7,
+          "orb": 32,
+          "ftr": 30.3
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_south-dakota-st_green-bay",
+      "tip_utc": "2026-12-22T01:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 75.7,
+        "away": 69.6,
+        "margin": 6.1,
+        "total": 145.3,
+        "p_home_win": 0.71,
+        "total_sd": 16.4,
+        "p_over": 0.52
+      },
+      "market": {
+        "spread": -5.5,
+        "total": 144.5,
+        "p_home": 0.67,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "South Dakota St.",
+        "conf": "Sum",
+        "rank": 182,
+        "adj_o": 109,
+        "adj_d": 112,
+        "net": -3,
+        "tempo": 66.1,
+        "tempo_momentum": 0.3,
+        "offense": {
+          "efg": 51.6,
+          "to": 16.9,
+          "orb": 32.1,
+          "ftr": 36.8,
+          "ft_pct": 75.1
+        },
+        "opp_defense": {
+          "efg": 51.8,
+          "to": 17.8,
+          "orb": 32.4,
+          "ftr": 42.4
+        }
+      },
+      "away": {
+        "team": "Green Bay",
+        "conf": "Horz",
+        "rank": 204,
+        "adj_o": 105.6,
+        "adj_d": 111.1,
+        "net": -5.5,
+        "tempo": 67.3,
+        "tempo_momentum": 0.2,
+        "offense": {
+          "efg": 50.5,
+          "to": 18,
+          "orb": 29.6,
+          "ftr": 34.6,
+          "ft_pct": 71
+        },
+        "opp_defense": {
+          "efg": 51.8,
+          "to": 16.9,
+          "orb": 30.6,
+          "ftr": 37
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_texas_prairie-view-a-m",
+      "tip_utc": "2026-12-22T01:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 92.7,
+        "away": 57,
+        "margin": 35.7,
+        "total": 149.6,
+        "p_home_win": 0.999,
+        "total_sd": 16.4,
+        "p_over": 0.503
+      },
+      "market": {
+        "spread": -38.5,
+        "total": 149.5,
+        "p_home": 0.992,
+        "sources": 3,
+        "used": "spread: dk pm ks | total: dk pm ks | win: pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Texas",
+        "conf": "SEC",
+        "rank": 15,
+        "adj_o": 122.5,
+        "adj_d": 93.2,
+        "net": 29.4,
+        "tempo": 69.6,
+        "tempo_momentum": 0.3,
+        "offense": {
+          "efg": 54.1,
+          "to": 17.5,
+          "orb": 38.1,
+          "ftr": 48.4,
+          "ft_pct": 69.3
+        },
+        "opp_defense": {
+          "efg": 52.9,
+          "to": 18.5,
+          "orb": 34.8,
+          "ftr": 43.4
+        }
+      },
+      "away": {
+        "team": "Prairie View A&M",
+        "conf": "SWAC",
+        "rank": 325,
+        "adj_o": 97.2,
+        "adj_d": 113.9,
+        "net": -16.7,
+        "tempo": 68.2,
+        "tempo_momentum": 0.2,
+        "offense": {
+          "efg": 47.8,
+          "to": 17.7,
+          "orb": 28.9,
+          "ftr": 30.5,
+          "ft_pct": 71.9
+        },
+        "opp_defense": {
+          "efg": 47.4,
+          "to": 18.9,
+          "orb": 27.1,
+          "ftr": 32.6
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_texas-a-m-corpus-chris_stephen-f-austin",
+      "tip_utc": "2026-12-22T01:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 73.9,
+        "away": 72.2,
+        "margin": 1.7,
+        "total": 146.1,
+        "p_home_win": 0.561,
+        "total_sd": 16.4,
+        "p_over": 0.575
+      },
+      "market": {
+        "spread": 0,
+        "total": 143,
+        "p_home": 0.5,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Texas A&M Corpus Chris",
+        "conf": "Slnd",
+        "rank": 199,
+        "adj_o": 103.2,
+        "adj_d": 107.8,
+        "net": -4.6,
+        "tempo": 68.5,
+        "tempo_momentum": 1.1,
+        "offense": {
+          "efg": 50.5,
+          "to": 19,
+          "orb": 31.4,
+          "ftr": 36.7,
+          "ft_pct": 68.4
+        },
+        "opp_defense": {
+          "efg": 50.2,
+          "to": 18.4,
+          "orb": 31.6,
+          "ftr": 43.3
+        }
+      },
+      "away": {
+        "team": "Stephen F. Austin",
+        "conf": "Slnd",
+        "rank": 173,
+        "adj_o": 108.3,
+        "adj_d": 110.3,
+        "net": -2,
+        "tempo": 67.8,
+        "tempo_momentum": 0.9,
+        "offense": {
+          "efg": 51.6,
+          "to": 18.1,
+          "orb": 32.7,
+          "ftr": 37.3,
+          "ft_pct": 73.5
+        },
+        "opp_defense": {
+          "efg": 50.7,
+          "to": 17.6,
+          "orb": 31.1,
+          "ftr": 44.5
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_arizona_northern-illinois",
+      "tip_utc": "2026-12-22T02:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 91.7,
+        "away": 63.3,
+        "margin": 28.4,
+        "total": 155,
+        "p_home_win": 0.995,
+        "total_sd": 16.4,
+        "p_over": 0.573
+      },
+      "market": {
+        "spread": -25.5,
+        "total": 152,
+        "p_home": 0.976,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Arizona",
+        "conf": "B12",
+        "rank": 5,
+        "adj_o": 126.9,
+        "adj_d": 94.6,
+        "net": 32.3,
+        "tempo": 70.7,
+        "tempo_momentum": 0.7,
+        "offense": {
+          "efg": 55.7,
+          "to": 15.8,
+          "orb": 33.4,
+          "ftr": 39.4,
+          "ft_pct": 75.6
+        },
+        "opp_defense": {
+          "efg": 51.4,
+          "to": 16.4,
+          "orb": 30.6,
+          "ftr": 43.9
+        }
+      },
+      "away": {
+        "team": "Northern Illinois",
+        "conf": "Horz",
+        "rank": 187,
+        "adj_o": 110.8,
+        "adj_d": 114.1,
+        "net": -3.4,
+        "tempo": 63.9,
+        "tempo_momentum": -1.3,
+        "offense": {
+          "efg": 51.2,
+          "to": 16.9,
+          "orb": 34.7,
+          "ftr": 35.2,
+          "ft_pct": 72.4
+        },
+        "opp_defense": {
+          "efg": 47.7,
+          "to": 17.3,
+          "orb": 28.9,
+          "ftr": 31.7
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_illinois-st_belmont",
+      "tip_utc": "2026-12-22T02:00:00Z",
+      "neutral": false,
+      "proj": {
+        "home": 73.8,
+        "away": 66.3,
+        "margin": 7.5,
+        "total": 140.2,
+        "p_home_win": 0.75,
+        "total_sd": 16.4,
+        "p_over": 0.517
+      },
+      "market": {
+        "spread": -7.5,
+        "total": 139.5,
+        "p_home": 0.757,
+        "sources": 3,
+        "used": "dk pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "Illinois St.",
+        "conf": "MVC",
+        "rank": 105,
+        "adj_o": 114.2,
+        "adj_d": 106.7,
+        "net": 7.5,
+        "tempo": 65.5,
+        "tempo_momentum": 0.6,
+        "offense": {
+          "efg": 53.5,
+          "to": 18.2,
+          "orb": 32.9,
+          "ftr": 35.2,
+          "ft_pct": 72.5
+        },
+        "opp_defense": {
+          "efg": 50.4,
+          "to": 17.6,
+          "orb": 30.3,
+          "ftr": 31.8
+        }
+      },
+      "away": {
+        "team": "Belmont",
+        "conf": "MVC",
+        "rank": 143,
+        "adj_o": 106.6,
+        "adj_d": 106.3,
+        "net": 0.3,
+        "tempo": 66.8,
+        "tempo_momentum": -0.2,
+        "offense": {
+          "efg": 53.6,
+          "to": 21,
+          "orb": 30.6,
+          "ftr": 37.7,
+          "ft_pct": 69.8
+        },
+        "opp_defense": {
+          "efg": 50.9,
+          "to": 17.2,
+          "orb": 31.9,
+          "ftr": 36.9
+        }
+      }
+    },
+    {
+      "game_id": "2026-12-21_utep_kent-st",
+      "tip_utc": "2026-12-22T02:00:00Z",
+      "neutral": true,
+      "proj": {
+        "home": 70.4,
+        "away": 69.8,
+        "margin": 0.5,
+        "total": 140.2,
+        "p_home_win": 0.519,
+        "total_sd": 16.4,
+        "p_over": 0.48
+      },
+      "market": {
+        "spread": -3.5,
+        "total": 141,
+        "p_home": 0.601,
+        "sources": 2,
+        "used": "pm ks",
+        "note": ""
+      },
+      "home": {
+        "team": "UTEP",
+        "conf": "MWC",
+        "rank": 151,
+        "adj_o": 106.7,
+        "adj_d": 106.7,
+        "net": -0,
+        "tempo": 66.5,
+        "tempo_momentum": 0.7,
+        "offense": {
+          "efg": 53.1,
+          "to": 20.3,
+          "orb": 33.5,
+          "ftr": 34.5,
+          "ft_pct": 69.6
+        },
+        "opp_defense": {
+          "efg": 50.2,
+          "to": 18.7,
+          "orb": 31.4,
+          "ftr": 41.1
+        }
+      },
+      "away": {
+        "team": "Kent St.",
+        "conf": "MAC",
+        "rank": 162,
+        "adj_o": 106.6,
+        "adj_d": 107.5,
+        "net": -0.8,
+        "tempo": 67.7,
+        "tempo_momentum": 0.2,
+        "offense": {
+          "efg": 49.1,
+          "to": 18.1,
+          "orb": 34.5,
+          "ftr": 35.4,
+          "ft_pct": 71.1
+        },
+        "opp_defense": {
+          "efg": 51.5,
+          "to": 19.7,
+          "orb": 29.6,
+          "ftr": 42.4
+        }
+      }
+    }
+  ]
+}
