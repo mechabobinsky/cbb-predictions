@@ -6,4 +6,7 @@
 - They are **not** committed before tip, so they can't be checked the way the record can. That's why they're kept apart:
   nothing in this file counts toward `results/`.
 - The model's settings changed a few times in this stretch (for example the early-season prior on Dec 2).
-- The file was first committed on 2026-12-15 and only gets new rows until 2026-12-18. Rows are never edited.
+- The file was first committed on 2026-12-15 and only gets new rows until 2026-12-18. Values already in it are never edited.
+- On 2026-12-22 the market's closing numbers (the `*_close` columns) were added to the rows already here. They come from the
+  same private price log: for each game, the last snapshot before its tip, blended the same way `results/` does it. Closing
+  snapshots started on 2026-12-01, so earlier games have none. No value that was already in the file changed.

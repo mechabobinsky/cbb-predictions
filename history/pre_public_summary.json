@@ -2,7 +2,7 @@
   "note": "Logged privately before the public record began; not committed before tip; not part of the record.",
   "first_date": "2026-11-29",
   "last_date": "2026-12-18",
-  "updated_utc": "2026-12-19T16:29:41Z",
+  "updated_utc": "2026-12-22T16:45:30Z",
   "overall": {
     "games": 725,
     "model_alone": {
@@ -36,6 +36,33 @@
           "n": 725,
           "model": 13.568,
           "market": 13.334
+        }
+      },
+      "at_close": {
+        "winners": {
+          "n": 635,
+          "model": 0.742,
+          "market": 0.739
+        },
+        "brier": {
+          "n": 635,
+          "model": 0.164,
+          "market": 0.161
+        },
+        "logloss": {
+          "n": 635,
+          "model": 0.483,
+          "market": 0.477
+        },
+        "margin_mae": {
+          "n": 671,
+          "model": 9.181,
+          "market": 9.001
+        },
+        "total_mae": {
+          "n": 671,
+          "model": 13.448,
+          "market": 13.192
         }
       }
     },
