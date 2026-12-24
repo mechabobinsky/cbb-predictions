@@ -40,3 +40,34 @@ The ten games (margins are from the first team's side):
 | 2026-12-21 | Boise St. 75, Santa Clara 83 | +4.3 | -8 |
 | 2026-12-21 | George Washington 78, Utah St. 66 | -9.6 | +12 |
 | 2026-12-21 | Duke 68, Texas Tech 48 | -0.2 | +20 |
+
+## 2026-12-24: eight games missing from the pre-public history
+
+The same mistake left eight neutral-site games out of `history/pre_public.csv` (November 29 to December 18). That file isn't part of the public record, but it should be complete.
+
+What changed:
+
+- The eight games were added to the end of `history/pre_public.csv`. The 725 rows already there did not change.
+- `history/pre_public_summary.json` was recalculated.
+
+| Pre-public, Nov 29 to Dec 18 | Before (725 games) | After (733 games) |
+| --- | --- | --- |
+| Winners, model | 75.8% | 76.0% |
+| Winners, market | 75.1% | 75.4% |
+| Margin error, model | 9.13 | 9.12 |
+| Margin error, market | 8.95 | 8.95 |
+| Total error, model | 13.57 | 13.59 |
+| Total error, market | 13.33 | 13.36 |
+
+Winners are counted on the games that had a market win chance (720 before, 728 after).
+
+| Date | Final score | Projected margin | Actual margin |
+| --- | --- | --- | --- |
+| 2026-11-29 | North Texas 62, Drake 47 | +0.8 | +15 |
+| 2026-12-05 | Villanova 74, Saint Joseph's 68 | +7.0 | +6 |
+| 2026-12-09 | Robert Morris 43, Duquesne 66 | -10.5 | -23 |
+| 2026-12-12 | VCU 82, Florida Atlantic 71 | +13.0 | +11 |
+| 2026-12-12 | Wisconsin 52, Villanova 60 | +1.8 | -8 |
+| 2026-12-13 | McNeese St. 75, Loyola Marymount 56 | +2.0 | +19 |
+| 2026-12-15 | Auburn 87, Middle Tennessee 64 | +22.0 | +23 |
+| 2026-12-18 | Missouri St. 55, Iowa St. 69 | -27.5 | -14 |
