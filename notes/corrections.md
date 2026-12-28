@@ -2,6 +2,15 @@
 
 Mistakes in the public files, and what was done about them.
 
+## 2026-12-28: New Orleans was missing until December 23
+
+ESPN lists New Orleans as "LSU New Orleans" this season, and the model didn't recognize the new name. That was fixed on December 22.
+
+- Two games were never predicted, so they aren't in the results: December 19 at Houston Christian (lost 91-67) and December 21 at Incarnate Word (lost 68-62).
+- The ratings files from December 19 to 22 show New Orleans about 160th with a 0-0 record. None of its games were counted. It was 297th on December 23, and 330th on December 28 after some missing player data was added.
+
+The old files were not changed. Each day's games are now compared with ESPN's schedule before anything is published.
+
 ## 2026-12-24: ten games left out of the results
 
 Ten neutral-site games from December 19 to 21 were listed in `excluded_games.md` as "no final score (postponed or cancelled)". That was wrong. All ten were played.
