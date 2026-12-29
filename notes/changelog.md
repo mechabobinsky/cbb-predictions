@@ -2,6 +2,10 @@
 
 Every change to the model that affects predictions goes here, with the date it took effect. The `model_version` column in each prediction file matches a version below.
 
+## v2.5 (2026-12-30)
+
+Neutral sites now come from ESPN's neutral-site flag only. Before this, some home games with an event name (like "Classic" or "Challenge") were treated as neutral and got no home court. See `corrections.md`.
+
 ## v2.4 (2026-12-17)
 
 First public version. The public record starts with it on 2026-12-19.

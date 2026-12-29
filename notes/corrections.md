@@ -11,6 +11,17 @@ ESPN lists New Orleans as "LSU New Orleans" this season, and the model didn't re
 
 The old files were not changed. Each day's games are now compared with ESPN's schedule before anything is published.
 
+## 2026-12-30: two home games predicted as neutral
+
+UTEP hosted both of these games, but the model treated them as neutral because of the event name (Sun Bowl Invitational). UTEP got no home court, which is worth about 4 points.
+
+| Date | Final score | Projected margin | With home court | Actual margin |
+| --- | --- | --- | --- | --- |
+| 2026-12-20 | UTEP 80, Howard 67 | +3.2 | +7.0 | +13 |
+| 2026-12-21 | UTEP 61, Kent St. 65 | +0.5 | +4.3 | -4 |
+
+The prediction files and grades were not changed. Both games stay in the record with the numbers committed before tip. Another 24 games in the pre-public history had the same problem. Fixed in v2.5.
+
 ## 2026-12-24: ten games left out of the results
 
 Ten neutral-site games from December 19 to 21 were listed in `excluded_games.md` as "no final score (postponed or cancelled)". That was wrong. All ten were played.
