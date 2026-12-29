@@ -1,67 +1,67 @@
 {
-  "updated_utc": "2026-12-24T20:50:58Z",
+  "updated_utc": "2026-12-29T15:49:04Z",
   "first_date": "2026-12-19",
-  "last_date": "2026-12-23",
+  "last_date": "2026-12-28",
   "overall": {
-    "games": 246,
+    "games": 257,
     "model_alone": {
-      "winners": 0.764,
-      "margin_mae": 9.735,
-      "total_mae": 13.151
+      "winners": 0.774,
+      "margin_mae": 9.679,
+      "total_mae": 12.979
     },
     "vs_market": {
       "at_posting": {
         "winners": {
-          "n": 246,
-          "model": 0.764,
-          "market": 0.776
+          "n": 257,
+          "model": 0.774,
+          "market": 0.786
         },
         "brier": {
-          "n": 246,
-          "model": 0.146,
-          "market": 0.141
+          "n": 257,
+          "model": 0.14,
+          "market": 0.135
         },
         "logloss": {
-          "n": 246,
-          "model": 0.439,
-          "market": 0.423
+          "n": 257,
+          "model": 0.423,
+          "market": 0.408
         },
         "margin_mae": {
-          "n": 246,
-          "model": 9.735,
-          "market": 9.545
+          "n": 257,
+          "model": 9.679,
+          "market": 9.492
         },
         "total_mae": {
-          "n": 246,
-          "model": 13.151,
-          "market": 13.014
+          "n": 257,
+          "model": 12.979,
+          "market": 12.819
         }
       },
       "at_close": {
         "winners": {
-          "n": 243,
-          "model": 0.761,
-          "market": 0.778
+          "n": 254,
+          "model": 0.772,
+          "market": 0.787
         },
         "brier": {
-          "n": 243,
-          "model": 0.148,
-          "market": 0.143
+          "n": 254,
+          "model": 0.142,
+          "market": 0.138
         },
         "logloss": {
-          "n": 243,
-          "model": 0.444,
-          "market": 0.429
+          "n": 254,
+          "model": 0.428,
+          "market": 0.414
         },
         "margin_mae": {
-          "n": 246,
-          "model": 9.735,
-          "market": 9.573
+          "n": 257,
+          "model": 9.679,
+          "market": 9.508
         },
         "total_mae": {
-          "n": 246,
-          "model": 13.151,
-          "market": 12.927
+          "n": 257,
+          "model": 12.979,
+          "market": 12.747
         }
       }
     },
@@ -111,21 +111,21 @@
         },
         {
           "bin": "70-80%",
-          "n": 30,
-          "predicted": 0.754,
-          "actual": 0.6
+          "n": 31,
+          "predicted": 0.753,
+          "actual": 0.613
         },
         {
           "bin": "80-90%",
-          "n": 29,
-          "predicted": 0.853,
-          "actual": 0.966
+          "n": 31,
+          "predicted": 0.856,
+          "actual": 0.968
         },
         {
           "bin": "90-100%",
-          "n": 81,
+          "n": 89,
           "predicted": 0.977,
-          "actual": 0.951
+          "actual": 0.955
         }
       ],
       "market": [
@@ -173,86 +173,86 @@
         },
         {
           "bin": "70-80%",
-          "n": 26,
-          "predicted": 0.744,
-          "actual": 0.808
+          "n": 27,
+          "predicted": 0.745,
+          "actual": 0.815
         },
         {
           "bin": "80-90%",
-          "n": 28,
-          "predicted": 0.857,
-          "actual": 0.893
+          "n": 30,
+          "predicted": 0.859,
+          "actual": 0.9
         },
         {
           "bin": "90-100%",
-          "n": 77,
+          "n": 85,
           "predicted": 0.969,
-          "actual": 0.961
+          "actual": 0.965
         }
       ]
     }
   },
   "by_model_version": {
     "v2.4": {
-      "games": 246,
+      "games": 257,
       "model_alone": {
-        "winners": 0.764,
-        "margin_mae": 9.735,
-        "total_mae": 13.151
+        "winners": 0.774,
+        "margin_mae": 9.679,
+        "total_mae": 12.979
       },
       "vs_market": {
         "at_posting": {
           "winners": {
-            "n": 246,
-            "model": 0.764,
-            "market": 0.776
+            "n": 257,
+            "model": 0.774,
+            "market": 0.786
           },
           "brier": {
-            "n": 246,
-            "model": 0.146,
-            "market": 0.141
+            "n": 257,
+            "model": 0.14,
+            "market": 0.135
           },
           "logloss": {
-            "n": 246,
-            "model": 0.439,
-            "market": 0.423
+            "n": 257,
+            "model": 0.423,
+            "market": 0.408
           },
           "margin_mae": {
-            "n": 246,
-            "model": 9.735,
-            "market": 9.545
+            "n": 257,
+            "model": 9.679,
+            "market": 9.492
           },
           "total_mae": {
-            "n": 246,
-            "model": 13.151,
-            "market": 13.014
+            "n": 257,
+            "model": 12.979,
+            "market": 12.819
           }
         },
         "at_close": {
           "winners": {
-            "n": 243,
-            "model": 0.761,
-            "market": 0.778
+            "n": 254,
+            "model": 0.772,
+            "market": 0.787
           },
           "brier": {
-            "n": 243,
-            "model": 0.148,
-            "market": 0.143
+            "n": 254,
+            "model": 0.142,
+            "market": 0.138
           },
           "logloss": {
-            "n": 243,
-            "model": 0.444,
-            "market": 0.429
+            "n": 254,
+            "model": 0.428,
+            "market": 0.414
           },
           "margin_mae": {
-            "n": 246,
-            "model": 9.735,
-            "market": 9.573
+            "n": 257,
+            "model": 9.679,
+            "market": 9.508
           },
           "total_mae": {
-            "n": 246,
-            "model": 13.151,
-            "market": 12.927
+            "n": 257,
+            "model": 12.979,
+            "market": 12.747
           }
         }
       },
@@ -302,21 +302,21 @@
           },
           {
             "bin": "70-80%",
-            "n": 30,
-            "predicted": 0.754,
-            "actual": 0.6
+            "n": 31,
+            "predicted": 0.753,
+            "actual": 0.613
           },
           {
             "bin": "80-90%",
-            "n": 29,
-            "predicted": 0.853,
-            "actual": 0.966
+            "n": 31,
+            "predicted": 0.856,
+            "actual": 0.968
           },
           {
             "bin": "90-100%",
-            "n": 81,
+            "n": 89,
             "predicted": 0.977,
-            "actual": 0.951
+            "actual": 0.955
           }
         ],
         "market": [
@@ -364,21 +364,21 @@
           },
           {
             "bin": "70-80%",
-            "n": 26,
-            "predicted": 0.744,
-            "actual": 0.808
+            "n": 27,
+            "predicted": 0.745,
+            "actual": 0.815
           },
           {
             "bin": "80-90%",
-            "n": 28,
-            "predicted": 0.857,
-            "actual": 0.893
+            "n": 30,
+            "predicted": 0.859,
+            "actual": 0.9
           },
           {
             "bin": "90-100%",
-            "n": 77,
+            "n": 85,
             "predicted": 0.969,
-            "actual": 0.961
+            "actual": 0.965
           }
         ]
       }
@@ -386,65 +386,65 @@
   },
   "by_month": {
     "2026-12": {
-      "games": 246,
+      "games": 257,
       "model_alone": {
-        "winners": 0.764,
-        "margin_mae": 9.735,
-        "total_mae": 13.151
+        "winners": 0.774,
+        "margin_mae": 9.679,
+        "total_mae": 12.979
       },
       "vs_market": {
         "at_posting": {
           "winners": {
-            "n": 246,
-            "model": 0.764,
-            "market": 0.776
+            "n": 257,
+            "model": 0.774,
+            "market": 0.786
           },
           "brier": {
-            "n": 246,
-            "model": 0.146,
-            "market": 0.141
+            "n": 257,
+            "model": 0.14,
+            "market": 0.135
           },
           "logloss": {
-            "n": 246,
-            "model": 0.439,
-            "market": 0.423
+            "n": 257,
+            "model": 0.423,
+            "market": 0.408
           },
           "margin_mae": {
-            "n": 246,
-            "model": 9.735,
-            "market": 9.545
+            "n": 257,
+            "model": 9.679,
+            "market": 9.492
           },
           "total_mae": {
-            "n": 246,
-            "model": 13.151,
-            "market": 13.014
+            "n": 257,
+            "model": 12.979,
+            "market": 12.819
           }
         },
         "at_close": {
           "winners": {
-            "n": 243,
-            "model": 0.761,
-            "market": 0.778
+            "n": 254,
+            "model": 0.772,
+            "market": 0.787
           },
           "brier": {
-            "n": 243,
-            "model": 0.148,
-            "market": 0.143
+            "n": 254,
+            "model": 0.142,
+            "market": 0.138
           },
           "logloss": {
-            "n": 243,
-            "model": 0.444,
-            "market": 0.429
+            "n": 254,
+            "model": 0.428,
+            "market": 0.414
           },
           "margin_mae": {
-            "n": 246,
-            "model": 9.735,
-            "market": 9.573
+            "n": 257,
+            "model": 9.679,
+            "market": 9.508
           },
           "total_mae": {
-            "n": 246,
-            "model": 13.151,
-            "market": 12.927
+            "n": 257,
+            "model": 12.979,
+            "market": 12.747
           }
         }
       },
@@ -494,21 +494,21 @@
           },
           {
             "bin": "70-80%",
-            "n": 30,
-            "predicted": 0.754,
-            "actual": 0.6
+            "n": 31,
+            "predicted": 0.753,
+            "actual": 0.613
           },
           {
             "bin": "80-90%",
-            "n": 29,
-            "predicted": 0.853,
-            "actual": 0.966
+            "n": 31,
+            "predicted": 0.856,
+            "actual": 0.968
           },
           {
             "bin": "90-100%",
-            "n": 81,
+            "n": 89,
             "predicted": 0.977,
-            "actual": 0.951
+            "actual": 0.955
           }
         ],
         "market": [
@@ -556,21 +556,21 @@
           },
           {
             "bin": "70-80%",
-            "n": 26,
-            "predicted": 0.744,
-            "actual": 0.808
+            "n": 27,
+            "predicted": 0.745,
+            "actual": 0.815
           },
           {
             "bin": "80-90%",
-            "n": 28,
-            "predicted": 0.857,
-            "actual": 0.893
+            "n": 30,
+            "predicted": 0.859,
+            "actual": 0.9
           },
           {
             "bin": "90-100%",
-            "n": 77,
+            "n": 85,
             "predicted": 0.969,
-            "actual": 0.961
+            "actual": 0.965
           }
         ]
       }
