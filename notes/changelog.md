@@ -2,6 +2,10 @@
 
 Every change to the model that affects predictions goes here, with the date it took effect. The `model_version` column in each prediction file matches a version below.
 
+## v2.6 (2026-12-31)
+
+Two small changes, mostly to projected totals. How high-scoring a team's games are now moves more slowly away from its preseason estimate. Older games lose weight smoothly instead of after a fixed 40 days. Over seven past seasons the average miss on totals fell by about 0.03 points; margins and winners were about the same.
+
 ## v2.5 (2026-12-30)
 
 Neutral sites now come from ESPN's neutral-site flag only. Before this, some home games with an event name (like "Classic" or "Challenge") were treated as neutral and got no home court. See `corrections.md`.
