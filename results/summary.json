@@ -1,67 +1,67 @@
 {
-  "updated_utc": "2026-12-31T15:58:49Z",
+  "updated_utc": "2027-01-01T16:20:39Z",
   "first_date": "2026-12-19",
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "overall": {
-    "games": 355,
+    "games": 396,
     "model_alone": {
-      "winners": 0.78,
-      "margin_mae": 9.55,
-      "total_mae": 13.108
+      "winners": 0.765,
+      "margin_mae": 9.493,
+      "total_mae": 13.219
     },
     "vs_market": {
       "at_posting": {
         "winners": {
-          "n": 355,
-          "model": 0.78,
-          "market": 0.789
+          "n": 396,
+          "model": 0.765,
+          "market": 0.78
         },
         "brier": {
-          "n": 355,
-          "model": 0.138,
-          "market": 0.134
+          "n": 396,
+          "model": 0.148,
+          "market": 0.142
         },
         "logloss": {
-          "n": 355,
-          "model": 0.415,
-          "market": 0.402
+          "n": 396,
+          "model": 0.44,
+          "market": 0.425
         },
         "margin_mae": {
-          "n": 355,
-          "model": 9.55,
-          "market": 9.373
+          "n": 396,
+          "model": 9.493,
+          "market": 9.278
         },
         "total_mae": {
-          "n": 355,
-          "model": 13.108,
-          "market": 12.89
+          "n": 396,
+          "model": 13.219,
+          "market": 13.009
         }
       },
       "at_close": {
         "winners": {
-          "n": 352,
-          "model": 0.778,
-          "market": 0.79
+          "n": 393,
+          "model": 0.763,
+          "market": 0.779
         },
         "brier": {
-          "n": 352,
-          "model": 0.14,
-          "market": 0.135
+          "n": 393,
+          "model": 0.149,
+          "market": 0.144
         },
         "logloss": {
-          "n": 352,
-          "model": 0.418,
-          "market": 0.405
+          "n": 393,
+          "model": 0.444,
+          "market": 0.429
         },
         "margin_mae": {
-          "n": 355,
-          "model": 9.55,
-          "market": 9.379
+          "n": 396,
+          "model": 9.493,
+          "market": 9.292
         },
         "total_mae": {
-          "n": 355,
-          "model": 13.108,
-          "market": 12.789
+          "n": 396,
+          "model": 13.219,
+          "market": 12.888
         }
       }
     },
@@ -75,57 +75,57 @@
         },
         {
           "bin": "10-20%",
-          "n": 7,
-          "predicted": 0.17,
-          "actual": 0.143
+          "n": 9,
+          "predicted": 0.174,
+          "actual": 0.111
         },
         {
           "bin": "20-30%",
-          "n": 16,
+          "n": 18,
           "predicted": 0.257,
-          "actual": 0.312
+          "actual": 0.278
         },
         {
           "bin": "30-40%",
-          "n": 27,
-          "predicted": 0.343,
-          "actual": 0.296
+          "n": 28,
+          "predicted": 0.344,
+          "actual": 0.286
         },
         {
           "bin": "40-50%",
-          "n": 31,
-          "predicted": 0.458,
-          "actual": 0.484
+          "n": 36,
+          "predicted": 0.457,
+          "actual": 0.472
         },
         {
           "bin": "50-60%",
-          "n": 33,
-          "predicted": 0.559,
-          "actual": 0.485
+          "n": 39,
+          "predicted": 0.557,
+          "actual": 0.462
         },
         {
           "bin": "60-70%",
-          "n": 30,
+          "n": 36,
           "predicted": 0.65,
           "actual": 0.667
         },
         {
           "bin": "70-80%",
-          "n": 44,
-          "predicted": 0.749,
-          "actual": 0.636
+          "n": 59,
+          "predicted": 0.751,
+          "actual": 0.627
         },
         {
           "bin": "80-90%",
-          "n": 39,
+          "n": 41,
           "predicted": 0.856,
-          "actual": 0.949
+          "actual": 0.951
         },
         {
           "bin": "90-100%",
-          "n": 124,
-          "predicted": 0.977,
-          "actual": 0.968
+          "n": 126,
+          "predicted": 0.976,
+          "actual": 0.96
         }
       ],
       "market": [
@@ -137,57 +137,57 @@
         },
         {
           "bin": "10-20%",
-          "n": 10,
-          "predicted": 0.157,
+          "n": 11,
+          "predicted": 0.16,
           "actual": 0
         },
         {
           "bin": "20-30%",
-          "n": 18,
-          "predicted": 0.263,
-          "actual": 0.167
+          "n": 21,
+          "predicted": 0.257,
+          "actual": 0.143
         },
         {
           "bin": "30-40%",
-          "n": 20,
-          "predicted": 0.349,
-          "actual": 0.5
+          "n": 22,
+          "predicted": 0.351,
+          "actual": 0.455
         },
         {
           "bin": "40-50%",
-          "n": 37,
-          "predicted": 0.455,
-          "actual": 0.405
+          "n": 42,
+          "predicted": 0.456,
+          "actual": 0.381
         },
         {
           "bin": "50-60%",
-          "n": 29,
-          "predicted": 0.543,
-          "actual": 0.517
+          "n": 36,
+          "predicted": 0.544,
+          "actual": 0.528
         },
         {
           "bin": "60-70%",
-          "n": 45,
-          "predicted": 0.651,
-          "actual": 0.622
+          "n": 50,
+          "predicted": 0.654,
+          "actual": 0.64
         },
         {
           "bin": "70-80%",
-          "n": 36,
-          "predicted": 0.749,
-          "actual": 0.806
+          "n": 49,
+          "predicted": 0.745,
+          "actual": 0.735
         },
         {
           "bin": "80-90%",
-          "n": 37,
-          "predicted": 0.855,
-          "actual": 0.892
+          "n": 40,
+          "predicted": 0.854,
+          "actual": 0.9
         },
         {
           "bin": "90-100%",
-          "n": 120,
+          "n": 122,
           "predicted": 0.969,
-          "actual": 0.975
+          "actual": 0.967
         }
       ]
     }
@@ -572,69 +572,247 @@
           }
         ]
       }
-    }
-  },
-  "by_month": {
-    "2026-12": {
-      "games": 355,
+    },
+    "v2.6": {
+      "games": 41,
       "model_alone": {
-        "winners": 0.78,
-        "margin_mae": 9.55,
-        "total_mae": 13.108
+        "winners": 0.634,
+        "margin_mae": 9.005,
+        "total_mae": 14.188
       },
       "vs_market": {
         "at_posting": {
           "winners": {
-            "n": 355,
-            "model": 0.78,
-            "market": 0.789
+            "n": 41,
+            "model": 0.634,
+            "market": 0.707
           },
           "brier": {
-            "n": 355,
-            "model": 0.138,
-            "market": 0.134
+            "n": 41,
+            "model": 0.232,
+            "market": 0.217
           },
           "logloss": {
-            "n": 355,
-            "model": 0.415,
-            "market": 0.402
+            "n": 41,
+            "model": 0.663,
+            "market": 0.631
           },
           "margin_mae": {
-            "n": 355,
-            "model": 9.55,
-            "market": 9.373
+            "n": 41,
+            "model": 9.005,
+            "market": 8.451
           },
           "total_mae": {
-            "n": 355,
-            "model": 13.108,
-            "market": 12.89
+            "n": 41,
+            "model": 14.188,
+            "market": 14.037
           }
         },
         "at_close": {
           "winners": {
-            "n": 352,
-            "model": 0.778,
-            "market": 0.79
+            "n": 41,
+            "model": 0.634,
+            "market": 0.683
           },
           "brier": {
-            "n": 352,
-            "model": 0.14,
-            "market": 0.135
+            "n": 41,
+            "model": 0.232,
+            "market": 0.22
           },
           "logloss": {
-            "n": 352,
-            "model": 0.418,
-            "market": 0.405
+            "n": 41,
+            "model": 0.663,
+            "market": 0.635
           },
           "margin_mae": {
-            "n": 355,
-            "model": 9.55,
-            "market": 9.379
+            "n": 41,
+            "model": 9.005,
+            "market": 8.537
           },
           "total_mae": {
-            "n": 355,
-            "model": 13.108,
-            "market": 12.789
+            "n": 41,
+            "model": 14.188,
+            "market": 13.744
+          }
+        }
+      },
+      "calibration": {
+        "model": [
+          {
+            "bin": "10-20%",
+            "n": 2,
+            "predicted": 0.187,
+            "actual": 0
+          },
+          {
+            "bin": "20-30%",
+            "n": 2,
+            "predicted": 0.256,
+            "actual": 0
+          },
+          {
+            "bin": "30-40%",
+            "n": 1,
+            "predicted": 0.367,
+            "actual": 0
+          },
+          {
+            "bin": "40-50%",
+            "n": 5,
+            "predicted": 0.454,
+            "actual": 0.4
+          },
+          {
+            "bin": "50-60%",
+            "n": 6,
+            "predicted": 0.548,
+            "actual": 0.333
+          },
+          {
+            "bin": "60-70%",
+            "n": 6,
+            "predicted": 0.654,
+            "actual": 0.667
+          },
+          {
+            "bin": "70-80%",
+            "n": 15,
+            "predicted": 0.757,
+            "actual": 0.6
+          },
+          {
+            "bin": "80-90%",
+            "n": 2,
+            "predicted": 0.849,
+            "actual": 1
+          },
+          {
+            "bin": "90-100%",
+            "n": 2,
+            "predicted": 0.953,
+            "actual": 0.5
+          }
+        ],
+        "market": [
+          {
+            "bin": "10-20%",
+            "n": 1,
+            "predicted": 0.192,
+            "actual": 0
+          },
+          {
+            "bin": "20-30%",
+            "n": 3,
+            "predicted": 0.222,
+            "actual": 0
+          },
+          {
+            "bin": "30-40%",
+            "n": 2,
+            "predicted": 0.366,
+            "actual": 0
+          },
+          {
+            "bin": "40-50%",
+            "n": 5,
+            "predicted": 0.468,
+            "actual": 0.2
+          },
+          {
+            "bin": "50-60%",
+            "n": 7,
+            "predicted": 0.548,
+            "actual": 0.571
+          },
+          {
+            "bin": "60-70%",
+            "n": 5,
+            "predicted": 0.676,
+            "actual": 0.8
+          },
+          {
+            "bin": "70-80%",
+            "n": 13,
+            "predicted": 0.735,
+            "actual": 0.538
+          },
+          {
+            "bin": "80-90%",
+            "n": 3,
+            "predicted": 0.842,
+            "actual": 1
+          },
+          {
+            "bin": "90-100%",
+            "n": 2,
+            "predicted": 0.955,
+            "actual": 0.5
+          }
+        ]
+      }
+    }
+  },
+  "by_month": {
+    "2026-12": {
+      "games": 396,
+      "model_alone": {
+        "winners": 0.765,
+        "margin_mae": 9.493,
+        "total_mae": 13.219
+      },
+      "vs_market": {
+        "at_posting": {
+          "winners": {
+            "n": 396,
+            "model": 0.765,
+            "market": 0.78
+          },
+          "brier": {
+            "n": 396,
+            "model": 0.148,
+            "market": 0.142
+          },
+          "logloss": {
+            "n": 396,
+            "model": 0.44,
+            "market": 0.425
+          },
+          "margin_mae": {
+            "n": 396,
+            "model": 9.493,
+            "market": 9.278
+          },
+          "total_mae": {
+            "n": 396,
+            "model": 13.219,
+            "market": 13.009
+          }
+        },
+        "at_close": {
+          "winners": {
+            "n": 393,
+            "model": 0.763,
+            "market": 0.779
+          },
+          "brier": {
+            "n": 393,
+            "model": 0.149,
+            "market": 0.144
+          },
+          "logloss": {
+            "n": 393,
+            "model": 0.444,
+            "market": 0.429
+          },
+          "margin_mae": {
+            "n": 396,
+            "model": 9.493,
+            "market": 9.292
+          },
+          "total_mae": {
+            "n": 396,
+            "model": 13.219,
+            "market": 12.888
           }
         }
       },
@@ -648,57 +826,57 @@
           },
           {
             "bin": "10-20%",
-            "n": 7,
-            "predicted": 0.17,
-            "actual": 0.143
+            "n": 9,
+            "predicted": 0.174,
+            "actual": 0.111
           },
           {
             "bin": "20-30%",
-            "n": 16,
+            "n": 18,
             "predicted": 0.257,
-            "actual": 0.312
+            "actual": 0.278
           },
           {
             "bin": "30-40%",
-            "n": 27,
-            "predicted": 0.343,
-            "actual": 0.296
+            "n": 28,
+            "predicted": 0.344,
+            "actual": 0.286
           },
           {
             "bin": "40-50%",
-            "n": 31,
-            "predicted": 0.458,
-            "actual": 0.484
+            "n": 36,
+            "predicted": 0.457,
+            "actual": 0.472
           },
           {
             "bin": "50-60%",
-            "n": 33,
-            "predicted": 0.559,
-            "actual": 0.485
+            "n": 39,
+            "predicted": 0.557,
+            "actual": 0.462
           },
           {
             "bin": "60-70%",
-            "n": 30,
+            "n": 36,
             "predicted": 0.65,
             "actual": 0.667
           },
           {
             "bin": "70-80%",
-            "n": 44,
-            "predicted": 0.749,
-            "actual": 0.636
+            "n": 59,
+            "predicted": 0.751,
+            "actual": 0.627
           },
           {
             "bin": "80-90%",
-            "n": 39,
+            "n": 41,
             "predicted": 0.856,
-            "actual": 0.949
+            "actual": 0.951
           },
           {
             "bin": "90-100%",
-            "n": 124,
-            "predicted": 0.977,
-            "actual": 0.968
+            "n": 126,
+            "predicted": 0.976,
+            "actual": 0.96
           }
         ],
         "market": [
@@ -710,57 +888,57 @@
           },
           {
             "bin": "10-20%",
-            "n": 10,
-            "predicted": 0.157,
+            "n": 11,
+            "predicted": 0.16,
             "actual": 0
           },
           {
             "bin": "20-30%",
-            "n": 18,
-            "predicted": 0.263,
-            "actual": 0.167
+            "n": 21,
+            "predicted": 0.257,
+            "actual": 0.143
           },
           {
             "bin": "30-40%",
-            "n": 20,
-            "predicted": 0.349,
-            "actual": 0.5
+            "n": 22,
+            "predicted": 0.351,
+            "actual": 0.455
           },
           {
             "bin": "40-50%",
-            "n": 37,
-            "predicted": 0.455,
-            "actual": 0.405
+            "n": 42,
+            "predicted": 0.456,
+            "actual": 0.381
           },
           {
             "bin": "50-60%",
-            "n": 29,
-            "predicted": 0.543,
-            "actual": 0.517
+            "n": 36,
+            "predicted": 0.544,
+            "actual": 0.528
           },
           {
             "bin": "60-70%",
-            "n": 45,
-            "predicted": 0.651,
-            "actual": 0.622
+            "n": 50,
+            "predicted": 0.654,
+            "actual": 0.64
           },
           {
             "bin": "70-80%",
-            "n": 36,
-            "predicted": 0.749,
-            "actual": 0.806
+            "n": 49,
+            "predicted": 0.745,
+            "actual": 0.735
           },
           {
             "bin": "80-90%",
-            "n": 37,
-            "predicted": 0.855,
-            "actual": 0.892
+            "n": 40,
+            "predicted": 0.854,
+            "actual": 0.9
           },
           {
             "bin": "90-100%",
-            "n": 120,
+            "n": 122,
             "predicted": 0.969,
-            "actual": 0.975
+            "actual": 0.967
           }
         ]
       }
